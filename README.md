@@ -33,7 +33,7 @@
 [Foundry URL]: https://foundryvtt.com
 
 [Version]: https://img.shields.io/badge/Version-14.371-informational?style=flat-square
-[VersionURL]: https://github.com/GMonlineua/foundryvtt-ua/releases/tag/v14.371
+[VersionURL]: https://github.com/MagnarIUK/foundryvtt-ua/releases/tag/v14.371
 
 [License]: https://img.shields.io/badge/License-MIT-green?style=flat-square
 [URL]: https://github.com/MagnarIUK/foundryvtt-ua/blob/main/LICENSE.md
