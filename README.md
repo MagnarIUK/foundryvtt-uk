@@ -16,24 +16,24 @@
 5.  Увімкніть модуль у налаштуваннях "Manage Module".
 6.  В головному меню (Configuration and Setup) у вкладці "Configuration" встановіть як "Default Language" українську мову.
 
-## Автори
+
+## Автор форку:
+ - Маґнар
+
+## Оригінальні Автори:
  - Владислав Дракула
  - Кем
  - Сергій Уразматов
 
 ## Зворотні Зв'язок
-Будь який фідбек по перекладу, оформленню і т.д., а також інші пропозиції можна писати в приватні повідомлення Discord vlad_dracula.
+Щодо фідбеку будь-ласка, створюйте github issues.
 
-## Інше
- - [Локалізація WoD 5e](https://foundryvtt.com/packages/vtm5e-ukrainian)
- - [Локалізація PF 2e](https://foundryvtt.com/packages/pfe2ukua)
- - [Локалізація D&D5e](https://foundryvtt.com/packages/lang-uk-dnd5e)
 
-[Foundry]: https://img.shields.io/badge/Foundry-14.367-orange?style=flat-square
+[Foundry]: https://img.shields.io/badge/Foundry-14.371-orange?style=flat-square
 [Foundry URL]: https://foundryvtt.com
 
-[Version]: https://img.shields.io/badge/Version-14.367-informational?style=flat-square
-[VersionURL]: https://github.com/GMonlineua/foundryvtt-ua/releases/tag/v13.341
+[Version]: https://img.shields.io/badge/Version-14.371-informational?style=flat-square
+[VersionURL]: https://github.com/GMonlineua/foundryvtt-ua/releases/tag/v14.371
 
 [License]: https://img.shields.io/badge/License-MIT-green?style=flat-square
-[URL]: https://github.com/GMonlineua/foundryvtt-ua/blob/main/LICENSE.md
+[URL]: https://github.com/MagnarIUK/foundryvtt-ua/blob/main/LICENSE.md
