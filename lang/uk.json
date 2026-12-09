@@ -1,5 +1,4 @@
 {
-  "Foundry Virtual Tabletop": "Foundry Virtual Tabletop",
   "ADVENTURE": {
     "ImportSubmit": "Імпортувати пригоду",
     "ImportProgress": "Імпортування",
@@ -65,6 +64,10 @@
         "hint": "Додаткова назва для допомоги з визначенням джерела світла.",
         "label": "Назва"
       },
+      "hidden": {
+        "label": "Прихований",
+        "hint": "Тимчасово вимкнути це джерело світла."
+      },
       "rotation": {
         "label": "Кут обертання"
       },
@@ -75,10 +78,6 @@
       "walls": {
         "label": "Обмежується стінами",
         "hint": "Налаштуйте, чи буде область дії цього джерела світла обмежена стінами."
-      },
-      "hidden": {
-        "hint": "Тимчасово вимкнути це джерело світла.",
-        "label": "Прихований"
       }
     },
     "LABELS": {
@@ -395,8 +394,6 @@
     "NavLabel": "Навігація бойовими зіткненнями",
     "Begin": "Почати зіткнення",
     "Create": "Створити зіткнення",
-    "Delete": "Видалити зіткнення",
-    "Encounter": "Зіткнення",
     "EncounterPrevious": "Активувати попереднє зіткнення",
     "EncounterNext": "Активувати наступне зіткнення",
     "End": "Завершити зіткнення",
@@ -430,21 +427,21 @@
     "TurnPrev": "Попередній хід",
     "CannotLinkToScene": "Неможливо прив'язати бій до сцени, яка не містить усіх його учасників.",
     "ACTIONS": {
-      "LinkToScene": "Прив'язати до відкритої сцени",
-      "UnlinkFromScene": "Від'єднати від сцени",
       "EditName": "Редагувати назву",
-      "EditNameTitle": "Редагувати назву зітнення"
+      "EditNameTitle": "Редагувати назву зітнення",
+      "LinkToScene": "Прив'язати до відкритої сцени",
+      "UnlinkFromScene": "Від'єднати від сцени"
     },
     "FIELDS": {
+      "name": {
+        "label": "Назва бою",
+        "hint": "Вкажіть коротку назву для цього зітнення, яка допоможе його ідентифікувати."
+      },
       "round": {
         "label": "Раунд"
       },
       "turn": {
         "label": "Хід"
-      },
-      "name": {
-        "hint": "Вкажіть коротку назву для цього зітнення, яка допоможе його ідентифікувати.",
-        "label": "Назва бою"
       }
     },
     "TURN_MARKERS": {
@@ -474,30 +471,16 @@
               "hint": "Увімкнути маркери ходу бою для всіх токенів."
             },
             "src": {
-              "label": "Media Source",
-              "hint": "An image or video file to use by default as a Token turn marker."
+              "label": "Медіаджерело",
+              "hint": "Зображення або відеофайл, який використовується за замовчуванням як маркер ходу токена."
             },
             "animation": {
               "label": "Анімація",
               "hint": "Тип анімації, що використовуватиметься усталено для кожного маркера ходу токена."
             },
             "disposition": {
-              "label": "Disposition Tint",
-              "hint": "Apply a tint to the turn marker based on the Token disposition."
-            }
-          }
-        },
-        "core": {
-          "combatTrackerConfig": {
-            "turnMarker": {
-              "disposition": {
-                "hint": "Застосувати відтінок до маркера ходу на основі ставлення токена.",
-                "label": "Відтінок ставлення"
-              },
-              "src": {
-                "hint": "Зображення або відеофайл, який використовується за замовчуванням як маркер ходу токена.",
-                "label": "Медіаджерело"
-              }
+              "label": "Відтінок ставлення",
+              "hint": "Застосувати відтінок до маркера ходу на основі ставлення токена."
             }
           }
         }
@@ -510,27 +493,20 @@
     "Unknown": "Невідомий учасник бою",
     "PanTo": "Перемістити камеру до учасника бою",
     "Ping": "Підсвітити токен",
-    "ToggleVis": "Перемкнути видимість",
-    "ToggleDead": "Позначити переможеним",
+    "Hide": "Приховати",
+    "Show": "Показати",
+    "MarkDefeated": "Позначити переможеним",
+    "UnmarkDefeated": "Зняти позначку переможеного",
     "MovementHistoryCleared": "Очищено історію переміщень токена \"{name}\".",
     "WarnNonVisibleToken": "Цей учасник бою для вас невидимий.",
     "FIELDS": {
-      "actorId.label": "Represented Actor",
-      "tokenId.label": "Represented Token",
+      "actorId.label": "Представлений актор",
+      "tokenId.label": "Представлений токен",
       "name.label": "Відображуване ім'я",
       "defeated.label": "Переможений",
       "hidden.label": "Прихований",
-      "img.label": "Thumbnail Image",
-      "initiative.label": "Значення ініціативи",
-      "actorId": {
-        "label": "Представлений актор"
-      },
-      "img": {
-        "label": "Мініатюра"
-      },
-      "tokenId": {
-        "label": "Представлений токен"
-      }
+      "img.label": "Мініатюра",
+      "initiative.label": "Значення ініціативи"
     },
     "ACTIONS": {
       "Create": "Створити учасника бою",
@@ -539,11 +515,7 @@
       "Clear": "Очистити ініціативу",
       "Reroll": "Перекинути ініціативу",
       "ClearMovementHistory": "Очистити історію переміщень"
-    },
-    "Hide": "Приховати",
-    "MarkDefeated": "Позначити переможеним",
-    "Show": "Показати",
-    "UnmarkDefeated": "Зняти позначку переможеного"
+    }
   },
   "COMMON": {
     "AreYouSure": "Ви впевнені?",
@@ -551,14 +523,14 @@
     "Confirm": "Підтвердити",
     "Default": "Усталений",
     "Delete": "Видалити",
+    "FoundryVirtualTabletop": "Foundry Virtual Tabletop",
     "Invalid": "Недійсний",
     "No": "Ні",
     "None": "Немає",
     "Preview": "Попередній перегляд",
     "Unknown": "Невідомий",
     "Warning": "Попередження",
-    "Yes": "Так",
-    "FoundryVirtualTabletop": "Foundry Virtual Tabletop"
+    "Yes": "Так"
   },
   "COMPENDIUM": {
     "Name": "Назва збірника",
@@ -588,6 +560,10 @@
       "Start": "Імпорт {number} документів {type} та {folderNumber} тек до теки {folder}. Будь ласка, зачекайте.",
       "Finish": "Успішно імпортовано {number} документів типу {type} та {folderNumber} тек до теки {folder}."
     },
+    "ImportFolder": {
+      "InvalidDocument": "Ви не можете імпортувати документ {type} до колекції тек збірника {collection}.",
+      "InvalidDocuments": "Ви можете імпортувати лише документи тек до колекції тек збірника {collection}."
+    },
     "ImportEntry": "Імпортувати запис",
     "Locked": "{title} [Заблоковано]",
     "Migration": {
@@ -598,23 +574,25 @@
     "Type": "Тип документа",
     "TypeHint": "Кожен збірник містить певний тип документів.",
     "ToggleLocked": {
-      "Option": "Toggle Edit Lock",
       "Title": "Перемкнути блокування редагування: {compendium}",
+      "Lock": "Заблокувати",
       "Unlock": "Розблокувати",
-      "Warning": "Ви намагаєтеся розблокувати для редагування збірник, який не належить цьому світу. Будь-які зміни, внесені вами до цього збірника, можуть бути втрачені, якщо систему чи модуль, якому він належить, буде оновлено. Можливо, вам варто натомість дублювати збірник до свого світу. Як ви бажаєте продовжити?",
-      "Lock": "Заблокувати"
+      "Warning": "Ви намагаєтеся розблокувати для редагування збірник, який не належить цьому світу. Будь-які зміни, внесені вами до цього збірника, можуть бути втрачені, якщо систему чи модуль, якому він належить, буде оновлено. Можливо, вам варто натомість дублювати збірник до свого світу. Як ви бажаєте продовжити?"
     },
     "CannotViewWarning": "У вас недостатньо прав для перегляду цього збірника.",
+    "ModifyLocked": "Ви не можете змінювати вміст у цьому збірнику, оскільки він заблокований.",
+    "ModifyPermissionDenied": "У вас немає дозволу на зміну цього збірника.",
+    "CreatePermissionDenied": "У вас немає дозволу на створення збірника.",
     "OwnershipInheritBelow": "Успадкувати знизу",
     "OwnershipReset": "Скинути до типового",
     "ART": {
       "CONFIG": {
         "Hint": "Використовуйте стрілки, щоб налаштувати пріоритет джерел мистецтва. Коли для одного документа мистецтво надано з кількох джерел, буде використано те, що має найвищий пріоритет.",
+        "Items": "Предмети",
         "Portraits": "Портрети",
         "PriorityDecrease": "Зменшити пріоритет",
         "PriorityIncrease": "Збільшити пріоритет",
-        "Tokens": "Токени",
-        "Items": "Предмети"
+        "Tokens": "Токени"
       },
       "SETTING": {
         "Hint": "Налаштуйте, яке мистецтво, надане системою та модулями, слід використовувати.",
@@ -623,14 +601,7 @@
       }
     },
     "CopyId": "Копіювати ID збірника",
-    "IdCopiedClipboard": "ID збірника «{id}» скопійовано в буфер обміну.",
-    "CreatePermissionDenied": "У вас немає дозволу на створення збірника.",
-    "ImportFolder": {
-      "InvalidDocument": "Ви не можете імпортувати документ {type} до колекції тек збірника {collection}.",
-      "InvalidDocuments": "Ви можете імпортувати лише документи тек до колекції тек збірника {collection}."
-    },
-    "ModifyLocked": "Ви не можете змінювати вміст у цьому збірнику, оскільки він заблокований.",
-    "ModifyPermissionDenied": "У вас немає дозволу на зміну цього збірника."
+    "IdCopiedClipboard": "ID збірника «{id}» скопійовано в буфер обміну."
   },
   "CONTROLS": {
     "Title": "Довідник з керування грою",
@@ -722,6 +693,8 @@
     "RegionCone": "Намалювати конус",
     "RegionLine": "Намалювати лінію",
     "RegionPolygon": "Намалювати багатокутник",
+    "RegionGrid": "Малювати клітинки сітки",
+    "RegionGridP": "<span class=\"reference\">Клікніть</span>, щоб додати клітинки сітки. <span class=\"reference\">Клік правою кнопкою</span>, щоб видалити останню клітинку сітки. <span class=\"reference\">Подвійний клік</span>, щоб завершити.",
     "RegionHole": "Створити отвори",
     "RegionHoleP": "Коли активно, будь-яка фігура, яку ви намалюєте на регіоні за допомогою будь-якого з інструментів фігур, створить отвір, де поведінка регіону не застосовуватиметься.",
     "RegionSnap": "Коли активно, будь-яка фігура, яку ви намалюєте на регіоні за допомогою будь-якого з інструментів фігур, буде прив'язана до сітки.",
@@ -858,9 +831,7 @@
     "UndoDeleteObjects": "Скасовано видалення {count} об'єкт(ів) типу {type}.",
     "EmptyUndoHistory": "Більше немає відстежуваної історії для скасування об'єктів типу {type}.",
     "ObjectIsLocked": "Неможливо виконати цю дію, поки об'єкт типу {type} заблокований.",
-    "ObjectConfigured": "Неможливо виконати цю дію під час налаштування іншого об'єкта.",
-    "RegionGrid": "Малювати клітинки сітки",
-    "RegionGridP": "<span class=\"reference\">Клікніть</span>, щоб додати клітинки сітки. <span class=\"reference\">Клік правою кнопкою</span>, щоб видалити останню клітинку сітки. <span class=\"reference\">Подвійний клік</span>, щоб завершити."
+    "ObjectConfigured": "Неможливо виконати цю дію під час налаштування іншого об'єкта."
   },
   "DICE": {
     "ErrorNonNumeric": "Формула кидка кубиків \"{formula}\" не дала числового результату.",
@@ -981,6 +952,10 @@
       "width.label": "Ширина",
       "height.label": "Висота",
       "hidden.label": "Прихований",
+      "locked": {
+        "label": "Заблокований",
+        "hint": "Заборонити маніпуляції з полотном та редагування через палітру."
+      },
       "elevation.label": "Висота",
       "rotation.label": "Обертання",
       "sort": {
@@ -992,10 +967,6 @@
       "levels": {
         "label": "Рівні",
         "hint": "Виберіть рівні, до яких застосовується включення. Порожній вибір застосовує включення до всіх рівнів."
-      },
-      "locked": {
-        "hint": "Заборонити маніпуляції з полотном та редагування через палітру.",
-        "label": "Заблокований"
       }
     }
   },
@@ -1027,6 +998,10 @@
         "label": "Коефіцієнт згладжування",
         "hint": "Для малювання від руки коефіцієнт згладжування контролює величину згладжування сплайнів."
       },
+      "hidden": {
+        "label": "Прихований",
+        "hint": "Приховати цей малюнок від усіх гравців, крім його автора."
+      },
       "fillAlpha.label": "Непрозорість заповнення",
       "fillColor.label": "Колір заповнення",
       "fillType.label": "Тип заповнення",
@@ -1044,21 +1019,14 @@
         "width.label": "Ширина",
         "height.label": "Висота"
       },
-      "sort.label": "Sort",
+      "sort.label": "Порядок",
       "strokeAlpha.label": "Непрозорість лінії",
       "strokeColor.label": "Колір лінії",
       "strokeWidth.label": "Ширина лінії",
       "text.label": "Текстова мітка",
       "textAlpha.label": "Непрозорість тексту",
       "textColor.label": "Колір тексту",
-      "texture.label": "Текстура заповнення",
-      "hidden": {
-        "hint": "Приховати цей малюнок від усіх гравців, крім його автора.",
-        "label": "Прихований"
-      },
-      "sort": {
-        "label": "Порядок"
-      }
+      "texture.label": "Текстура заповнення"
     },
     "ACTIONS": {
       "resetDefaults": "Скинути до усталених",
@@ -1104,6 +1072,7 @@
     "StatusUpgrade": "Посилений",
     "Submit": "Застосувати зміни",
     "CHANGES": {
+      "Unregistered": "Тип зміни \"{type}\" не зареєстровано.",
       "PHASES": {
         "initial": {
           "label": "Початковий",
@@ -1122,8 +1091,7 @@
         "downgrade": "Пониження",
         "upgrade": "Підвищення",
         "override": "Перевизначення"
-      },
-      "Unregistered": "Тип зміни \"{type}\" не зареєстровано."
+      }
     },
     "DURATION": {
       "Header": "Тривалість ефекту",
@@ -1183,101 +1151,44 @@
       }
     },
     "FIELDS": {
-      "name.label": "Effect Name",
-      "img.label": "Effect Icon",
-      "tint.label": "Icon Tint Color",
-      "description.label": "Effect Description",
-      "disabled.label": "Effect Suspended",
-      "origin.label": "Effect Origin",
+      "name.label": "Назва ефекту",
+      "img.label": "Значок ефекту",
+      "tint.label": "Колір відтінку значка",
+      "description.label": "Опис ефекту",
+      "disabled.label": "Ефект призупинено",
+      "origin.label": "Джерело ефекту",
       "transfer": {
         "label": "Застосувати ефект до актора",
         "hint": "Якщо позначено, цей ефект буде застосовано до будь-якого актора, якому належить батьківський предмет цього ефекту."
       },
-      "statuses.label": "Status Conditions",
+      "statuses.label": "Умови стану",
       "showIcon": {
         "label": "Показувати значок?",
         "hint": "Чи має відображатися значок цього ефекту в інтерфейсі, поки ефект активний?"
       },
       "changes": {
         "element": {
-          "key.label": "Attribute Key",
-          "type.label": "Type",
-          "value.label": "Value",
-          "priority.label": "Priority",
+          "key.label": "Ключ атрибута",
+          "type.label": "Тип",
+          "value.label": "Значення",
+          "priority.label": "Пріоритет",
           "phase": {
             "label": "Фаза",
             "hint": "Момент під час підготовки даних або іншої події, коли застосовується зміна."
-          },
-          "key": {
-            "label": "Ключ атрибута"
-          },
-          "priority": {
-            "label": "Пріоритет"
-          },
-          "type": {
-            "label": "Тип"
-          },
-          "value": {
-            "label": "Значення"
           }
         }
       },
       "start": {
-        "combatant.label": "Combatant",
-        "round.label": "Round",
-        "turn.label": "Turn",
-        "initiative.label": "Initiative",
-        "time.label": "Start Time",
-        "combatant": {
-          "label": "Учасник бою"
-        },
-        "initiative": {
-          "label": "Ініціатива"
-        },
-        "round": {
-          "label": "Раунд"
-        },
-        "time": {
-          "label": "Час початку"
-        },
-        "turn": {
-          "label": "Хід"
-        }
+        "combatant.label": "Учасник бою",
+        "round.label": "Раунд",
+        "turn.label": "Хід",
+        "initiative.label": "Ініціатива",
+        "time.label": "Час початку"
       },
       "duration": {
-        "value.label": "Duration Value",
-        "units.label": "Duration Units",
-        "expiry.label": "Expiry Event",
-        "expiry": {
-          "label": "Подія закінчення"
-        },
-        "units": {
-          "label": "Одиниці тривалості"
-        },
-        "value": {
-          "label": "Значення тривалості"
-        }
-      },
-      "description": {
-        "label": "Опис ефекту"
-      },
-      "disabled": {
-        "label": "Ефект призупинено"
-      },
-      "img": {
-        "label": "Значок ефекту"
-      },
-      "name": {
-        "label": "Назва ефекту"
-      },
-      "origin": {
-        "label": "Джерело ефекту"
-      },
-      "statuses": {
-        "label": "Умови стану"
-      },
-      "tint": {
-        "label": "Колір відтінку значка"
+        "value.label": "Значення тривалості",
+        "units.label": "Одиниці тривалості",
+        "expiry.label": "Подія закінчення"
       }
     },
     "SHOW_ICON": {
@@ -1304,7 +1215,8 @@
     "NoWebGL": "Ваш браузер наразі не підтримує рендеринг WebGL, необхідний для Foundry Virtual Tabletop. Переконайтеся, що у вашому браузері увімкнено апаратне рендеринг та WebGL.",
     "NoWebGL2": "Ваш браузер наразі не підтримує рендеринг WebGL версії 2, який є важливим для коректної роботи Foundry Virtual Tabletop. Можуть виникати помилки або аномальна графічна поведінка.",
     "BackgroundTextureSize": "Ви використовуєте текстуру фону сцени з розмірами {width}px на {height}px. Один або обидва ці виміри перевищують максимальний розмір текстур {max}px, підтримуваний вашим пристроєм.",
-    "InvalidAdminKey": "Наданий пароль адміністратора сервера недійсний. Якщо ви забули налаштований пароль, вам потрібно буде вручну видалити файл <strong>Config/admin.txt</strong> з вашої папки даних користувача.",
+    "InvalidAdminCredentials": "Надане ім'я користувача або пароль адміністратора сервера недійсні. Якщо ви забули налаштовані облікові дані, вам потрібно буде вручну видалити файл <strong>Config/admin.txt</strong> з місця зберігання даних користувача.",
+    "TooManyAdminAttempts": "Забагато невдалих спроб входу адміністратора сервера. Будь ласка, спробуйте ще раз за кілька хвилин.",
     "LoadPackages": "Запит на перегляд існуючих пакунків не зміг підключитися до сервера Foundry. Переконайтеся, що ваша програма дозволяє вихідні з'єднання.",
     "NoTargetUsersForWhisper": "Немає цільових користувачів для цього приватного повідомлення. Перевірте написання або спробуйте \"/w [Ім'я користувача]\" замість цього.",
     "CantWhisper": "У вас немає дозволу надсилати приватні повідомлення іншим користувачам.",
@@ -1321,9 +1233,7 @@
       "Screen": "Foundry Virtual Tabletop вимагає розмір вікна {reqWidth}px на {reqHeight}px або більше. Поточні розміри цього вікна становлять {curWidth}px на {curHeight}px. Ви повинні збільшити розмір вікна, інакше деякі функції програмного забезпечення не працюватимуть належним чином.",
       "Scale": "Foundry Virtual Tabletop вимагає вікно з корисними розмірами {reqWidth}px на {reqHeight}px або більше. Поточні розміри цього вікна становлять {curWidth}px на {curHeight}px. Наразі у вас застосовано коефіцієнт масштабування на рівні операційної системи або браузера, що зменшує ефективний розмір вашого вікна. Ви повинні збільшити розмір вікна або зменшити коефіцієнт масштабування, застосований до вашого браузера, інакше деякі функції програмного забезпечення не працюватимуть належним чином.",
       "Window": "Foundry Virtual Tabletop вимагає вікно з корисними розмірами {reqWidth}px на {reqHeight}px або більше. Поточні розміри цього вікна становлять {curWidth}px на {curHeight}px. Ви повинні збільшити розмір вікна, інакше деякі функції програмного забезпечення не працюватимуть належним чином."
-    },
-    "InvalidAdminCredentials": "Надане ім'я користувача або пароль адміністратора сервера недійсні. Якщо ви забули налаштовані облікові дані, вам потрібно буде вручну видалити файл <strong>Config/admin.txt</strong> з місця зберігання даних користувача.",
-    "TooManyAdminAttempts": "Забагато невдалих спроб входу адміністратора сервера. Будь ласка, спробуйте ще раз за кілька хвилин."
+    }
   },
   "WARNING": {
     "GridConfigNoBG": "Ви використовуєте інструмент налаштування сітки для сцени без фонового зображення. Наразі це не рекомендується і може дати непередбачувані результати.",
@@ -1487,6 +1397,7 @@
     "TitleImageVideo": "Браузер зображень або відео",
     "TitleImage": "Браузер зображень",
     "TitleVideo": "Браузер відео",
+    "TitleTexture": "Браузер текстур",
     "TitleAudio": "Браузер аудіо",
     "TitleText": "Браузер документів",
     "TitleGraphics": "3D-браузер",
@@ -1496,8 +1407,7 @@
       "data": "Дані користувача",
       "public": "Основні дані",
       "s3": "Amazon S3"
-    },
-    "TitleTexture": "Браузер текстур"
+    }
   },
   "FONTS": {
     "AddFont": "Додати шрифт",
@@ -1523,22 +1433,28 @@
   "GAME.ReturnSetup": "Повернутися до налаштувань",
   "GAME.ReturnSetupActiveUser": "У цьому світі активний ще один користувач, який буде відключений. Бажаєте продовжити?",
   "GAME.ReturnSetupActiveUsers": "У цьому світі активні ще {number} користувачів, які будуть відключені. Бажаєте продовжити?",
+  "GAME.WorldShuttingDown": "Ігровий світ вимикається, і ви повернетеся на головну сторінку сервера.",
   "INFO.SceneViewCanvasDisabled": "Сцена \"{name}\" тепер переглядається, але не відображається, оскільки ігрове полотно вимкнено.",
-  "INVITATIONS.Copied": "Посилання на запрошення до гри скопійовано до буфера обміну",
-  "INVITATIONS.Instructions": "Поділіться наведеними нижче посиланнями на запрошення з користувачами, яких ви бажаєте приєднати до своєї гри. Локальне посилання на запрошення призначене для користувачів у вашій локальній мережі, тоді як інтернет-посилання підключається через Інтернет на налаштованому порту.",
-  "INVITATIONS.Internet": "Інтернет",
-  "INVITATIONS.Local": "Локальна мережа",
-  "INVITATIONS.Title": "Посилання на запрошення до гри",
-  "INVITATIONS.OpenConnection": "Здається, ваше з'єднання відкрите",
-  "INVITATIONS.ClosedConnection": "Здається, ваше з'єднання закрите",
-  "INVITATIONS.UnknownConnection": "Не вдалося визначити стан вашого з'єднання",
-  "INVITATIONS.DiscoveryFailed": "Наша служба визначення IP-адреси не змогла визначити вашу правильну IP-адресу, ви використовуєте IPv6, або ви наразі не підключені до Інтернету.",
+  "INVITATIONS": {
+    "Copied": "Посилання на запрошення до гри скопійовано до буфера обміну",
+    "Instructions": "Поділіться наведеними нижче посиланнями на запрошення з користувачами, яких ви бажаєте приєднати до своєї гри. Локальне посилання на запрошення призначене для користувачів у вашій локальній мережі, тоді як інтернет-посилання підключається через Інтернет на налаштованому порту.",
+    "Internet": "Інтернет (IPv4)",
+    "InternetV6": "Інтернет (IPv6)",
+    "Local": "Локальна мережа",
+    "Recheck": "Перевірити з'єднання знову",
+    "Title": "Посилання на запрошення до гри",
+    "OpenConnection": "Здається, ваше з'єднання відкрите",
+    "ClosedConnection": "Здається, ваше з'єднання закрите",
+    "UnknownConnection": "Не вдалося визначити стан вашого з'єднання",
+    "DiscoveryFailed": "Наша служба визначення IP-адреси не змогла визначити вашу правильну IP-адресу, ви використовуєте IPv6, або ви наразі не підключені до Інтернету."
+  },
   "ITEM.ViewArt": "Переглянути зображення елемента",
   "HOTBAR": {
     "Label": "Панель дій",
     "Empty": "Порожній слот",
     "ToggleSheet": "Показати {document}",
     "ClearConfirm": "Очистити всі призначені макроси з вашої панелі дій?",
+    "IsLocked": "Ви не можете виконати цю дію, поки панель дій заблокована.",
     "ACTIONS": {
       "Clear": "Очистити панель дій",
       "Mute": "Вимкнути звук",
@@ -1548,8 +1464,7 @@
       "Unlock": "Розблокувати панель дій",
       "PageNext": "Наступна сторінка",
       "PagePrev": "Попередня сторінка"
-    },
-    "IsLocked": "Ви не можете виконати цю дію, поки панель дій заблокована."
+    }
   },
   "HUD": {
     "ChangeLevel": "Змінити рівень",
@@ -1557,22 +1472,18 @@
     "OpenConfig": "Відкрити налаштування",
     "AssignStatusEffects": "Призначити умови стану",
     "SelectMovementAction": "Вибрати дію переміщення",
-    "ToggleTargetState": "Toggle Target State",
-    "ToggleCombatState": "Toggle Combat State",
-    "ToggleVis": "Toggle Visibility State",
-    "ToggleLock": "Toggle Locked State",
-    "ToFrontOrBack": "На передній план / на задній план",
-    "TilePlay": "Відтворити відео тайла",
-    "TilePause": "Призупинити відео тайла",
-    "WarningEffectNoActor": "Ви не можете призначати умови стану токену, з яким не пов'язано актора.",
+    "Target": "Ціль",
+    "Untarget": "Прибрати ціль",
     "EnterCombat": "Увійти в бій",
     "ExitCombat": "Вийти з бою",
     "Hide": "Приховати",
-    "Lock": "Заблокувати",
     "Show": "Показати",
-    "Target": "Ціль",
+    "Lock": "Заблокувати",
     "Unlock": "Розблокувати",
-    "Untarget": "Прибрати ціль"
+    "ToFrontOrBack": "На передній план / на задній план",
+    "TilePlay": "Відтворити відео тайла",
+    "TilePause": "Призупинити відео тайла",
+    "WarningEffectNoActor": "Ви не можете призначати умови стану токену, з яким не пов'язано актора."
   },
   "HTMLDocumentTagsElement.PLACEHOLDER": "Введіть UUID або перетягніть {type}",
   "JOURNAL": {
@@ -1634,57 +1545,24 @@
     "ShowImageCaption": "Показувати підпис зображення",
     "Level": "Рівень {level}",
     "FIELDS": {
-      "category.label": "Page Category",
+      "category.label": "Категорія сторінки",
       "image": {
-        "caption.label": "Image Caption",
-        "caption": {
-          "label": "Підпис зображення"
-        }
+        "caption.label": "Підпис зображення"
       },
-      "name.label": "Page Name",
-      "src.label": "File Path",
+      "name.label": "Назва сторінки",
+      "src.label": "Шлях до файлу",
       "text": {
-        "format.label": "Format",
-        "format": {
-          "label": "Формат"
-        }
+        "format.label": "Формат"
       },
       "title": {
-        "level.label": "Heading Level",
-        "show.label": "Display Page Title",
-        "level": {
-          "label": "Рівень заголовка"
-        },
-        "show": {
-          "label": "Показувати назву сторінки"
-        }
+        "level.label": "Рівень заголовка",
+        "show.label": "Показувати назву сторінки"
       },
       "video": {
-        "autoplay.label": "Autoplay Video",
-        "controls.label": "Show Video Controls",
-        "loop.label": "Loop Video",
-        "volume.label": "Video Volume",
-        "autoplay": {
-          "label": "Автовідтворення відео"
-        },
-        "controls": {
-          "label": "Показувати елементи керування відео"
-        },
-        "loop": {
-          "label": "Зациклювати відео"
-        },
-        "volume": {
-          "label": "Гучність відео"
-        }
-      },
-      "category": {
-        "label": "Категорія сторінки"
-      },
-      "name": {
-        "label": "Назва сторінки"
-      },
-      "src": {
-        "label": "Шлях до файлу"
+        "autoplay.label": "Автовідтворення відео",
+        "controls.label": "Показувати елементи керування відео",
+        "loop.label": "Зациклювати відео",
+        "volume.label": "Гучність відео"
       }
     }
   },
@@ -1902,12 +1780,7 @@
     "UnlockBar": "Розблокувати панель швидкого доступу",
     "EmptySlot": "Порожній слот {slot}",
     "CannotOverwrite": "Неможливо перезаписати цей макрос, оскільки панель швидкого доступу заблокована.",
-    "FIELDS": {
-      "command.label": "Команда",
-      "approver": {
-        "label": "Схвалив"
-      }
-    },
+    "AuthoredBy": "автор:",
     "APPROVAL": {
       "Approve": "Схвалити макрос",
       "Required": "Макрос \"{name}\" має бути схвалений Ігромайстром, перш ніж ви зможете його виконати.",
@@ -1916,7 +1789,10 @@
       "UnknownAuthor": "невідомим користувачем",
       "Warning": "Схвалення макроса \"<strong>{name}</strong>\", автором якого є {author}, дозволяє будь-якому користувачеві з відповідним дозволом запускати його код у власному клієнті, включно з Ігромайстрами, без подальшого підтвердження."
     },
-    "AuthoredBy": "автор:"
+    "FIELDS": {
+      "approver.label": "Схвалив",
+      "command.label": "Команда"
+    }
   },
   "MEASUREMENT": {
     "ABBR": {
@@ -1944,6 +1820,9 @@
     "Bugs": "Звіти про помилки чи проблеми",
     "DeactivateAll": "Деактивувати всі модулі",
     "Readme": "Документація",
+    "Author": "Автор",
+    "Authors": "Автори",
+    "URL": "URL",
     "Title": "Керування модулями",
     "Instructions": "Використовуйте цю форму, щоб налаштувати, які модулі активні у вашому поточному світі. Надсилання змін до активних модулів призведе до перезавантаження поточного сеансу.",
     "View": "Перелічені нижче модулі наразі активні в цьому світі.",
@@ -1974,10 +1853,7 @@
     "UpstreamPackages": "Є {number} пакунків, які потребують активності цього пакунка. Деактивація цього пакунка також деактивує ці пакунки.",
     "UnavailableDocuments": "Такі документи стануть недоступними, якщо ви деактивуєте ці модулі.",
     "Activate": "Активувати",
-    "Deactivate": "Деактивувати",
-    "Author": "Автор",
-    "Authors": "Автори",
-    "URL": "URL"
+    "Deactivate": "Деактивувати"
   },
   "NOTE.Create": "Створити нотатку на мапі",
   "NOTE.CreateJournal": "Створити відповідний запис журналу?",
@@ -2035,8 +1911,6 @@
     "LATENCY": "Затримка",
     "FPS": "FPS"
   },
-  "PLAYLIST.Delete": "Видалити плейлист",
-  "PLAYLIST.Edit": "Редагувати плейлист",
   "PLAYLIST.DefaultChannel": "Аудіоканал плейлиста",
   "PLAYLIST.CurrentlyPlaying": "Зараз грає",
   "PLAYLIST.ModeDisabled": "Лише звукова панель",
@@ -2053,7 +1927,7 @@
   "PLAYLIST.Update": "Оновити плейлист",
   "PLAYLIST.SortAlphabetical": "За алфавітом",
   "PLAYLIST.SortManual": "Вручну",
-  "PLAYLIST.SoundCreate": "Створити мелодію",
+  "PLAYLIST.SoundAdd": "Додати звук",
   "PLAYLIST.SoundEdit": "Редагувати мелодію",
   "PLAYLIST.SoundDelete": "Видалити мелодію",
   "PLAYLIST.SoundLoop": "Зациклити мелодію",
@@ -2063,6 +1937,7 @@
   "PLAYLIST.SoundPreload": "Передзавантажити мелодію",
   "PLAYLIST.SoundResume": "Продовжити мелодію",
   "PLAYLIST.SoundStop": "Зупинити мелодію",
+  "PLAYLIST.Preload": "Передзавантажити звуки",
   "PLAYLIST.BulkImport": {
     "Title": "Масовий імпорт мелодій",
     "Hint": "Виберіть теку, що містить мелодії для імпорту.",
@@ -2083,6 +1958,7 @@
     "CONTROLS": "Керування гучністю користувача",
     "TOOLTIP": "Гучність: {volume}%"
   },
+  "PLAYLIST_SOUND.Create": "Створити звук",
   "PLAYLIST_SOUND.Update": "Оновити трек",
   "PLAYLIST_SOUND.FIELDS": {
     "name.label": "Назва треку",
@@ -2097,36 +1973,35 @@
   "SCENE.AccessibilityGM": "Лише ІМ",
   "SCENE.AccessibilityAll": "Усі гравці",
   "SCENE.Activate": "Активувати",
-  "SCENE.Audio": "Audio",
+  "SCENE.Audio": "Аудіо",
   "SCENE.BackgroundScale": "Масштаб фонового зображення",
-  "SCENE.BackgroundScaleHint": "Використовуйте SHIFT+Коліщатко миші або SHIFT+Стрілка вгору та SHIFT+Стрілка вниз для налаштування розміру фонового зображення.",
+  "SCENE.BackgroundScaleHint": "Використовуйте SHIFT + Прокрутка або SHIFT + Стрілка вгору та SHIFT + Стрілка вниз для налаштування розміру фонового зображення сцени.",
   "SCENE.CaptureInitialViewPosition": "Позицію полотна захоплено як початковий вигляд у формі налаштувань сцени.",
-  "SCENE.Configure": "Налаштувати",
-  "SCENE.CurrentLevel": "Current Level",
-  "SCENE.Darkness": "Darkness",
-  "SCENE.Details": "Details",
+  "SCENE.CurrentLevel": "Поточний рівень",
+  "SCENE.Darkness": "Темрява",
+  "SCENE.Details": "Подробиці",
   "SCENE.Dimensions": "Розміри сцени",
   "SCENE.DimensionsHint": "Розміри сцени автоматично встановлюються відповідно до розмірів фонового зображення при першому налаштуванні фонового зображення.",
   "SCENE.DimensionChangeTitle": "Змінити розміри сцени?",
   "SCENE.DimensionChangeWarning": "Ви змінюєте базові розміри цієї сцени. Якщо ви вже розмістили об'єкти на цій сцені, ця операція може призвести до зміщення їх позицій відносно фонового зображення.",
   "SCENE.DimensionLinked": "Розміри сцени наразі пов'язані: зміна одного змінить інший для збереження співвідношення сторін. Натисніть, щоб розірвати зв'язок.",
-  "SCENE.DeterminingDimensions": "Determining Scene dimensions.",
+  "SCENE.DeterminingDimensions": "Визначення розмірів сцени.",
   "SCENE.DimensionUnlinked": "Розміри сцени наразі не пов'язані, зміна одного не змінить інший. Натисніть, щоб зв'язати.",
   "SCENE.DistortedDimensionsTitle": "Спотворені розміри сцени",
   "SCENE.DistortedDimensionsWarning": "Ви вибрали нові розміри, які мають інше співвідношення сторін, ніж оригінальні. Бажаєте автоматично змінити позиції розміщених об'єктів, таких як токени? Результат може виглядати спотвореним.",
-  "SCENE.Environment.Base": "Base Environment",
-  "SCENE.Environment.Dark": "Darkness Environment",
-  "SCENE.Environment.DarkHint": "Behaves as the base environmental settings, but applies as the scene's darkness level gets closer to 1.",
-  "SCENE.Environment.Reset": "Reset to Default Options",
-  "SCENE.FogOfWar": "Fog of War",
+  "SCENE.Environment.Base": "Базове середовище",
+  "SCENE.Environment.Dark": "Середовище темряви",
+  "SCENE.Environment.DarkHint": "Діє як базові налаштування середовища, але застосовується, коли рівень темряви сцени наближається до 1.",
+  "SCENE.Environment.Reset": "Скинути до типових параметрів",
+  "SCENE.FogOfWar": "Туман війни",
   "SCENE.GenerateThumb": "Створити мініатюру",
   "SCENE.GenerateThumbNoCanvas": "Мініатюру сцени неможливо створити з активним налаштуванням 'Вимкнути ігрове полотно'.",
   "SCENE.GenerateThumbUploadDenied": "Мініатюру сцени не вдалося створити, оскільки користувач не має дозволу на завантаження файлів.",
   "SCENE.GenerateThumbProgress": "Створення мініатюри для сцени {name}.",
   "SCENE.GenerateThumbSuccess": "Створено мініатюру для сцени {name}.",
-  "SCENE.GlobalIllumination": "Global Illumination",
-  "SCENE.GridAppearance": "Appearance",
-  "SCENE.GridAppearanceHint": "Configure the appearance of the grid lines.",
+  "SCENE.GlobalIllumination": "Глобальне освітлення",
+  "SCENE.GridAppearance": "Вигляд",
+  "SCENE.GridAppearanceHint": "Налаштуйте вигляд ліній сітки.",
   "SCENE.GridConfigTool": "Інструмент налаштування сітки",
   "SCENE.GridConfigToolHint": "Налаштуйте позицію сітки та фонового зображення за допомогою коліщатка миші та клавіш зі стрілками, або вручну встановивши наступні поля.",
   "SCENE.GridGridless": "Без сітки",
@@ -2135,66 +2010,67 @@
   "SCENE.GridHexEvenR": "Шестикутні рядки - парні",
   "SCENE.GridHexOddQ": "Шестикутні стовпці - непарні",
   "SCENE.GridHexEvenQ": "Шестикутні стовпці - парні",
-  "SCENE.GridMeasurement": "Measurement",
-  "SCENE.GridMechanics": "Mechanics",
+  "SCENE.GridMeasurement": "Вимірювання",
+  "SCENE.GridMechanics": "Механіка",
   "SCENE.GridSizeError": "Це змінення розміру зменшить розмір сітки нижче мінімуму в 50 пікселів. Якщо ви бажаєте зменшити до цього розміру, будь ласка, спочатку перейдіть до режиму без сітки, а після зміни розміру налаштуйте нову сітку.",
-  "SCENE.GridResizeHint": "Використовуйте ALT+Коліщатко миші або ALT+Стрілка вгору та ALT+Стрілка вниз для налаштування розміру сітки.",
+  "SCENE.GridResizeHint": "Використовуйте ALT + Прокрутка або ALT + Стрілка вгору та ALT + Стрілка вниз для налаштування розміру сітки.",
   "SCENE.GridPosition": "Зсув фонового зображення",
   "SCENE.GridPositionHint": "Використовуйте клавіші зі стрілками для зсуву фонового зображення.",
   "SCENE.GridReset": "Скинути зміни",
-  "SCENE.InheritedField": "This field's value is being inherited from the '{level}' level. Click here to edit it directly.",
-  "SCENE.InitialLevel": "Initial Level",
+  "SCENE.InheritedField": "Значення цього поля успадковується від рівня «{level}». Натисніть тут, щоб редагувати його безпосередньо.",
+  "SCENE.InitialLevel": "Початковий рівень",
   "SCENE.InitialView": "Початкова позиція вигляду",
   "SCENE.InitialViewButton": "Захопити поточний вигляд",
   "SCENE.InitialViewHint": "Встановіть усталену позицію камери, яка відображається при першому перегляді цієї сцени.",
   "SCENE.InvalidDimension": "Наданий розмір призведе до нецілочисельного значення для іншого розміру. Будь ласка, спробуйте інше значення або роз'єднайте розміри.",
   "SCENE.Loading": "Завантаження {name}",
   "SCENE.Notes": "Нотатки сцени",
-  "SCENE.Perception": "Perception",
+  "SCENE.Perception": "Сприйняття",
   "SCENE.Preload": "Передзавантажити сцену",
-  "SCENE.Presentation": "Presentation",
-  "SCENE.Properties": "Scene Properties",
+  "SCENE.Presentation": "Оформлення",
+  "SCENE.Properties": "Властивості сцени",
   "SCENE.View": "Переглянути сцену",
   "SCENE.ShiftBG": "Зсунути фон",
+  "SCENE.PullEveryone": "Перетягнути всіх",
   "SCENE.ToggleNav": "Перемкнути навігацію",
-  "SCENE.FogModeChangeMessage": "Fog exploration mode has changed. This will reload fog exploration and reset vision.",
+  "SCENE.FogModeChangeMessage": "Режим туману війни змінено. Це перезавантажить дослідження туману та скине зір.",
   "SCENE.Transition": {
-    "Animation": "Transition Animation",
-    "Preview": "Preview",
-    "Config": "Configure",
+    "Animation": "Анімація переходу",
+    "Preview": "Попередній перегляд",
+    "Config": "Налаштувати",
     "Types": {
-      "fade": "Fade",
-      "swirl": "Swirl",
-      "waterDrop": "Water Drop",
-      "morph": "Morph",
-      "crosshatch": "Crosshatch",
-      "wind": "Wind",
-      "waves": "Waves",
-      "whiteNoise": "White Noise",
-      "hologram": "Hologram",
-      "hole": "Hole",
-      "holeSwirl": "Hole Swirl",
-      "glitch": "Glitch",
-      "dots": "Dots"
+      "fade": "Згасання",
+      "swirl": "Вихор",
+      "waterDrop": "Крапля води",
+      "morph": "Морфінг",
+      "crosshatch": "Перехресна штриховка",
+      "wind": "Вітер",
+      "waves": "Хвилі",
+      "whiteNoise": "Білий шум",
+      "hologram": "Голограма",
+      "hole": "Отвір",
+      "holeSwirl": "Вихор отвору",
+      "glitch": "Збій",
+      "dots": "Крапки"
     }
   },
   "SCENE.FIELDS": {
     "initialLevel": {
-      "hint": "If a User has visibility of this Level, they will be placed on it when the Scene is activated for the first time, or if the Scene is active when joining the game.",
-      "label": "Initial Level"
+      "hint": "Якщо користувач має видимість цього рівня, він буде розміщений на ньому під час першого активування сцени або якщо сцена активна під час приєднання до гри.",
+      "label": "Початковий рівень"
     },
     "transition": {
       "type": {
-        "label": "Transition Type",
-        "hint": "The type of transition animation that is played when the Scene is viewed."
+        "label": "Тип переходу",
+        "hint": "Тип анімації переходу, яка відтворюється під час перегляду сцени."
       },
       "duration": {
-        "label": "Duration",
-        "hint": "The duration of the transition animation in milliseconds."
+        "label": "Тривалість",
+        "hint": "Тривалість анімації переходу в мілісекундах."
       },
       "activeOnly": {
-        "label": "Active Only",
-        "hint": "Play this transition animation only when the Scene is activated or when it is active after joining the game."
+        "label": "Лише коли активна",
+        "hint": "Відтворювати цю анімацію переходу лише тоді, коли сцену активовано або коли вона активна після приєднання до гри."
       }
     },
     "name.label": "Назва сцени",
@@ -2222,7 +2098,7 @@
       "thickness.label": "Товщина сітки",
       "color.label": "Колір сітки",
       "alpha.label": "Непрозорість сітки",
-      "distance.hint": "The distance each grid space represents on this scene, in units appropriate to the game system.",
+      "distance.hint": "Відстань, яку представляє кожна клітинка сітки на цій сцені, в одиницях, що відповідають ігровій системі.",
       "distance.label": "Відстань",
       "units.label": "Одиниці",
       "style.label": "Стиль сітки"
@@ -2231,26 +2107,26 @@
       "label": "Відсоток відступу",
       "hint": "Кількість додаткового відступу навколо фонового зображення сцени, що забезпечує корисний простір полотна."
     },
-    "shiftX.hint": "The offset applied to the Scene's playable area, which is centered on the canvas by default.",
-    "shiftX.label": "X-Shift",
-    "shiftY.label": "Y-Shift",
+    "shiftX.hint": "Зміщення, застосоване до ігрової області сцени, яка за замовчуванням відцентрована на полотні.",
+    "shiftX.label": "X-зміщення",
+    "shiftY.label": "Y-зміщення",
     "tokenVision": {
       "label": "Бачення токенів",
       "hint": "Обмежити видимість на цій сцені баченням керованих токенів. Якщо вимкнено, видима вся сцена."
     },
     "fog": {
       "MODES": {
-        "DISABLED": "None",
-        "INDIVIDUAL": "Individual",
-        "SHARED": "Shared"
+        "DISABLED": "Немає",
+        "INDIVIDUAL": "Індивідуальний",
+        "SHARED": "Спільний"
       },
       "mode": {
-        "label": "Exploration Mode",
-        "hint": "Controls Fog of War mode: \"None\" disables exploration (tokens only see what they currently can), \"Individual\" tracks exploration separately for each user, and \"Shared\" uses a single exploration state contributed to by all users."
+        "label": "Режим дослідження",
+        "hint": "Керує режимом туману війни: «Немає» вимикає дослідження (токени бачать лише те, що бачать зараз), «Індивідуальний» відстежує дослідження окремо для кожного користувача, а «Спільний» використовує єдиний стан дослідження, до якого долучаються всі користувачі."
       },
       "overlay": {
         "label": "Зображення туману війни",
-        "hint": "Необов'язкове зображення туману війни, яке малюється над недослідженими частинами сцени."
+        "hint": "Необов'язкове зображення туману війни, яке малюється над недослідженими частинами сцени. Якщо налаштовано колір недослідженого туману, зображення малюється поверх нього."
       },
       "colors": {
         "explored": {
@@ -2334,10 +2210,10 @@
     "SHEET": {
       "basics": "Основи",
       "grid": "Сітка",
-      "visibility": "Visibility",
-      "environment": "Environment",
-      "misc": "Miscellaneous",
-      "levels": "Levels"
+      "visibility": "Видимість",
+      "environment": "Середовище",
+      "misc": "Різне",
+      "levels": "Рівні"
     }
   },
   "SCENE_LEVEL": {
@@ -2346,66 +2222,34 @@
         "hint": "Сцени підтримують кілька вертикальних рівнів. Додайте новий рівень, щоб перетворити цю сцену на багаторівневу.",
         "label": "Додати рівень"
       },
-      "Down": "Down one level",
       "Edit": "Редагувати рівень",
-      "Remove": "Remove level",
-      "Up": "Up one level",
-      "View": "View level",
       "Delete": "Видалити рівень"
     },
     "FIELDS": {
       "background": {
         "label": "Фон",
-        "src.label": "Texture",
-        "color.label": "Color",
-        "tint.label": "Tint",
+        "src.label": "Текстура",
+        "color.label": "Колір",
+        "tint.label": "Відтінок",
         "alphaThreshold": {
           "label": "Поріг альфа-каналу",
           "hint": "Пікселі фонової текстури зі значеннями альфа нижче цього порога не обмежують світло чи погоду."
-        },
-        "color": {
-          "label": "Колір"
-        },
-        "src": {
-          "label": "Текстура"
-        },
-        "tint": {
-          "label": "Відтінок"
         }
       },
       "elevation": {
         "label": "Діапазон висот",
-        "bottom.label": "Background Elevation",
-        "top.label": "Foreground Elevation",
-        "bottom": {
-          "label": "Висота фону"
-        },
-        "top": {
-          "label": "Висота переднього плану"
-        }
+        "bottom.label": "Висота фону",
+        "top.label": "Висота переднього плану"
       },
       "foreground": {
         "label": "Передній план",
-        "src.label": "Texture",
-        "tint.label": "Tint",
-        "alphaThreshold.label": "Alpha Threshold",
-        "alphaThreshold": {
-          "label": "Поріг альфа-каналу"
-        },
-        "src": {
-          "label": "Текстура"
-        },
-        "tint": {
-          "label": "Відтінок"
-        }
+        "src.label": "Текстура",
+        "tint.label": "Відтінок",
+        "alphaThreshold.label": "Поріг альфа-каналу"
       },
       "fog": {
         "label": "Туман війни",
-        "src.label": "Unexplored Texture",
-        "tint.label": "Texture Tint",
-        "src": {
-          "label": "Зображення невивченої області"
-        }
+        "src.label": "Зображення невивченої області"
       },
       "textures": {
         "label": "Позиціонування",
@@ -2415,17 +2259,11 @@
         "offset": "Зміщення",
         "offsetX.label": "X",
         "offsetY.label": "Y",
-        "fit.label": "Fit Mode",
+        "fit.label": "Режим підгонки",
         "scale": "Масштаб",
         "scaleX.label": "X",
         "scaleY.label": "Y",
-        "rotation.label": "Rotation",
-        "fit": {
-          "label": "Режим підгонки"
-        },
-        "rotation": {
-          "label": "Поворот"
-        }
+        "rotation.label": "Поворот"
       },
       "visibility": {
         "label": "Видимість рівня",
@@ -2442,9 +2280,9 @@
     "EXPAND": "Розгорнути навігацію",
     "LABEL": "Навігація по сценах",
     "SCENE": {
+      "Viewing": "Переглядається",
       "Active": "Активна",
-      "Hidden": "Прихована",
-      "Viewing": "Переглядається"
+      "Hidden": "Прихована"
     }
   },
   "GRID.STYLES": {
@@ -2462,6 +2300,33 @@
       "label": "Зберегти налаштування програми",
       "warning": "Зміна цих параметрів конфігурації вимагатиме перезапуску вашого сервера, щоб вони набули чинності. Бажаєте продовжити?",
       "restart": "Параметри конфігурації програми Foundry Virtual Tabletop змінено. Ви повинні перезапустити сервер, щоб зміни набули чинності."
+    },
+    "SSL": {
+      "Content": {
+        "Attempt": "Foundry Virtual Tabletop спочатку спробує отримати сертифікат від сторонньої служби Let's Encrypt. Браузери автоматично довіряють цим сертифікатам, тому це рекомендований спосіб увімкнення SSL на вашому сервері. Отримання цих сертифікатів потребує, щоб ваш екземпляр був публічно доступним через порт 80, що в деяких обставинах може бути неможливим.",
+        "Fallback": "Якщо довірений сертифікат отримати не вдалося, буде видано самопідписаний сертифікат. Він усе одно шифрує з'єднання та дозволяє сучасні API браузерів, але браузери не довіряють таким сертифікатам неявно й покажуть для вас і ваших гравців помітне попередження. Це попередження можна безпечно ігнорувати.",
+        "DoNotShare": "Будьте обережні й не діліться згенерованим файлом приватного ключа (що закінчується на <code>-key.pem</code>) у вашій теці Config з будь-ким.",
+        "Terms": "Запит сертифіката у Let's Encrypt потребує, щоб ви погодилися з їхньою <a href=\"https://letsencrypt.org/repository/\">Угодою підписника</a>. Бажаєте продовжити?"
+      },
+      "ERRORS": {
+        "CertificateGenerationFailed": "Не вдалося згенерувати сертифікат, перегляньте журнали сервера для отримання подробиць.",
+        "CouldNotBind": "Не вдалося відповісти на запит центру сертифікації, оскільки запит на прив'язку до порту 80 було відхилено.",
+        "NoCandidates": "Не вдалося знайти жодної можливої адреси для генерації сертифіката.",
+        "NoChallenge": "Let's Encrypt не запропонував перевірку http-01 для вказаної адреси.",
+        "PortUnreachable": "Порт 80 недоступний публічно.",
+        "ProxySSL": "Цьому екземпляру не потрібен SSL-сертифікат, оскільки він уже знаходиться за зворотним проксі, який обробляє SSL."
+      },
+      "RenewalFailed": "Не вдалося поновити керований SSL-сертифікат: {error}",
+      "RenewalFailedInGame": "Не вдалося поновити керований SSL-сертифікат. Ймовірно, це не спричинить безпосередньої проблеми, але вам потрібно буде повернутися до налаштування за нагоди та спробувати згенерувати новий сертифікат або звернутися до того, хто керує вашим екземпляром Foundry Virtual Tabletop.",
+      "SelfSigned": "Сертифікат від Let's Encrypt отримати не вдалося, тому було видано самопідписаний сертифікат: {error}",
+      "Title": "Автоматично згенерувати сертифікат",
+      "Tooltip": "Автоматично (пере)генерувати SSL-сертифікати та ключі.",
+      "Trusted": "Довірений сертифікат отримано, і він буде поновлюватися автоматично. Перезапустіть сервер, щоб застосувати його.",
+      "Unlock": {
+        "Title": "Зупинити автоматичне поновлення",
+        "Tooltip": "Припинити автоматичне керування цим сертифікатом.",
+        "Warning": "Foundry Virtual Tabletop наразі керує цим сертифікатом і автоматично поновлює його до закінчення терміну дії. Якщо ви продовжите, сертифікат буде видалено, а автоматичне поновлення зупиниться, що дозволить вам керувати SSL-сертифікатами вручну. Бажаєте продовжити?"
+      }
     },
     "SSLCert": "SSL-сертифікат",
     "Telemetry": {
@@ -2482,6 +2347,10 @@
       "OtherSettings": "Інші налаштування"
     },
     "FIELDS": {
+      "adminUsername": {
+        "label": "Ім'я адміністратора",
+        "hint": "Ім'я користувача адміністратора використовується для захисту доступу до цієї зони налаштування Foundry Virtual Tabletop. Налаштування імені користувача адміністратора є необов'язковим, але рекомендованим."
+      },
       "adminPassword": {
         "label": "Пароль адміністратора",
         "hint": "Пароль адміністратора використовується для захисту доступу до цієї області налаштувань та конфігурації Foundry Virtual Tabletop. Настійно рекомендується встановити пароль адміністратора для вашого сервера."
@@ -2543,37 +2412,6 @@
       "fullscreen": {
         "label": "Повноекранний режим",
         "hint": "Відкривати програму в повноекранному режимі, без панелей інструментів та інших елементів інтерфейсу користувача."
-      },
-      "adminUsername": {
-        "hint": "Ім'я користувача адміністратора використовується для захисту доступу до цієї зони налаштування Foundry Virtual Tabletop. Налаштування імені користувача адміністратора є необов'язковим, але рекомендованим.",
-        "label": "Ім'я адміністратора"
-      }
-    },
-    "SSL": {
-      "Content": {
-        "Attempt": "Foundry Virtual Tabletop спочатку спробує отримати сертифікат від сторонньої служби Let's Encrypt. Браузери автоматично довіряють цим сертифікатам, тому це рекомендований спосіб увімкнення SSL на вашому сервері. Отримання цих сертифікатів потребує, щоб ваш екземпляр був публічно доступним через порт 80, що в деяких обставинах може бути неможливим.",
-        "DoNotShare": "Будьте обережні й не діліться згенерованим файлом приватного ключа (що закінчується на <code>-key.pem</code>) у вашій теці Config з будь-ким.",
-        "Fallback": "Якщо довірений сертифікат отримати не вдалося, буде видано самопідписаний сертифікат. Він усе одно шифрує з'єднання та дозволяє сучасні API браузерів, але браузери не довіряють таким сертифікатам неявно й покажуть для вас і ваших гравців помітне попередження. Це попередження можна безпечно ігнорувати.",
-        "Terms": "Запит сертифіката у Let's Encrypt потребує, щоб ви погодилися з їхньою <a href=\"https://letsencrypt.org/repository/\">Угодою підписника</a>. Бажаєте продовжити?"
-      },
-      "ERRORS": {
-        "CertificateGenerationFailed": "Не вдалося згенерувати сертифікат, перегляньте журнали сервера для отримання подробиць.",
-        "CouldNotBind": "Не вдалося відповісти на запит центру сертифікації, оскільки запит на прив'язку до порту 80 було відхилено.",
-        "NoCandidates": "Не вдалося знайти жодної можливої адреси для генерації сертифіката.",
-        "NoChallenge": "Let's Encrypt не запропонував перевірку http-01 для вказаної адреси.",
-        "PortUnreachable": "Порт 80 недоступний публічно.",
-        "ProxySSL": "Цьому екземпляру не потрібен SSL-сертифікат, оскільки він уже знаходиться за зворотним проксі, який обробляє SSL."
-      },
-      "RenewalFailed": "Не вдалося поновити керований SSL-сертифікат: {error}",
-      "RenewalFailedInGame": "Не вдалося поновити керований SSL-сертифікат. Ймовірно, це не спричинить безпосередньої проблеми, але вам потрібно буде повернутися до налаштування за нагоди та спробувати згенерувати новий сертифікат або звернутися до того, хто керує вашим екземпляром Foundry Virtual Tabletop.",
-      "SelfSigned": "Сертифікат від Let's Encrypt отримати не вдалося, тому було видано самопідписаний сертифікат: {error}",
-      "Title": "Автоматично згенерувати сертифікат",
-      "Tooltip": "Автоматично (пере)генерувати SSL-сертифікати та ключі.",
-      "Trusted": "Довірений сертифікат отримано, і він буде поновлюватися автоматично. Перезапустіть сервер, щоб застосувати його.",
-      "Unlock": {
-        "Title": "Зупинити автоматичне поновлення",
-        "Tooltip": "Припинити автоматичне керування цим сертифікатом.",
-        "Warning": "Foundry Virtual Tabletop наразі керує цим сертифікатом і автоматично поновлює його до закінчення терміну дії. Якщо ви продовжите, сертифікат буде видалено, а автоматичне поновлення зупиниться, що дозволить вам керувати SSL-сертифікатами вручну. Бажаєте продовжити?"
       }
     }
   },
@@ -2675,7 +2513,7 @@
   "SETTINGS.GridDiagonalsAlternating2": "Чергування (2/1/2)",
   "SETTINGS.GridDiagonalsIllegal": "Заборонені (∞)",
   "SETTINGS.UniversalKeybindingsN": "Універсальні ключі (експериментальне)",
-  "SETTINGS.UniversalKeybindingsL": "Встановіть відповідність клавіш за символом, який ви вводите, а не фізична позиція ключа. Покращує підтримку AZERTY, QWERTZ та інших макетів. Це експериментальна функція.",
+  "SETTINGS.UniversalKeybindingsL": "Встановити відповідність клавіш за символом, який ви вводите, а не фізичним положенням клавіші. Покращує підтримку AZERTY, QWERTZ та інших розкладок. Це експериментальна функція. Потрібне перезавантаження.",
   "SETTINGS.UI": {
     "MENU": {
       "name": "Налаштування інтерфейсу користувача",
@@ -2689,7 +2527,7 @@
       "other": "Інші налаштування"
     },
     "ACTIONS": {
-      "Reset": "Reset"
+      "Reset": "Скинути"
     },
     "FIELDS": {
       "uiScale": {
@@ -2714,6 +2552,10 @@
           "label": "Інтерфейс",
           "hint": "Вкажіть, чи бажаєте ви, щоб елементи інтерфейсу користувача відображалися з використанням світлої або темної теми."
         }
+      },
+      "chatBackground": {
+        "hint": "Показувати журнал чату з фоном, а не накладати картки чату поверх полотна.",
+        "label": "Фон чату"
       },
       "chatNotifications": {
         "label": "Сповіщення чату",
@@ -2816,14 +2658,16 @@
     "FavoritePackage": "Улюблене",
     "Verified": "Пакунок перевірено для цієї версії Foundry",
     "ErrorTimeout": "Запит до {url} перевищив час очікування через {timeout}с",
+    "GoBack": "Назад",
+    "ShuttingDown": {
+      "Confirm": "Ви впевнені, що хочете вимкнути сервер?",
+      "Title": "Вимкнення",
+      "Message": "Сервер вимикається. Щоб отримати доступ знову, його потрібно буде перезапустити.",
+      "Unavailable": "Сервер ще недоступний. Переконайтеся, що його перезапущено, або спробуйте ще раз за кілька секунд."
+    },
     "WarningsTitle": "Попередження щодо пакунків",
     "WarningsNone": "У вас немає попереджень!",
     "WarningsManage": "Керувати пакунком",
-    "ManifestUpdate": "Оновлена версія доступна за новою URL-адресою встановлення",
-    "ManifestUpdateAvailable": "Новіша версія \"{package}\" доступна за іншою URL-адресою встановлення. Це трапляється, коли змінилося місцезнаходження хостингу пакунку або автор.",
-    "PriorManifestUrl": "Попередня URL-адреса маніфесту (Версія {version})",
-    "UpdatedManifestUrl": "Оновлена URL-адреса маніфесту (Версія {version})",
-    "SwapToTheUpdatedManifest": "Бажаєте перейти на нову URL-адресу маніфесту? (рекомендовано)",
     "CurrentVersion": "Поточна версія",
     "ForceUpdate": "Примусове оновлення?",
     "DependencyNotInstalled": "Ця залежність не встановлена",
@@ -2853,12 +2697,15 @@
     "PackageInstalled": "Встановлено",
     "PackageNotOwned": "Не придбано",
     "PackageName": "Назва пакунку",
+    "PackageOwnershipUnknown": "Власність невідома",
+    "PackageOwnershipUnknownHint": "Ваші права на пакунок не вдалося отримати з foundryvtt.com, тому невідомо, чи є ви власником цього пакунка.",
     "PackageProtected": "Захищено",
     "PackageRequiresDowngradeHint": "Ви повинні понизити версію Foundry VTT до {vmax}, щоб встановити цей пакунок.",
     "PackageRequiresDowngradeLabel": "Потребує пониження версії",
     "PackageRequiresUpgradeHint": "Ви повинні оновити Foundry VTT до версії {vmin}, щоб встановити цей пакунок.",
     "PackageRequiresUpgradeLabel": "Потребує оновлення",
     "PackageVisAll": "Усі пакунки",
+    "PackageVisOwned": "Пакунки у власності",
     "PackageVisInst": "Встановлені",
     "PackageVisUnin": "Невстановлені",
     "PackageVisCompatible": "Сумісні",
@@ -2884,6 +2731,8 @@
     "PackageDependenciesCouldInstallSingular": "Залежність можна встановити автоматично.",
     "PackageDependenciesCouldInstallPlural": "{number} залежностей можна встановити автоматично.",
     "PackageDependenciesDecline": "Ви вирішили не встановлювати необхідні пакунки залежностей для {title}. Вам потрібно буде встановити їх вручну.",
+    "PackageDependenciesUnavailable": "Цей світ неможливо створити, оскільки такі необхідні залежності недоступні для встановлення:",
+    "PackageDependencyUnlisted": "Цей пакунок не внесено до списку.",
     "PackageDependenciesSuccess": "Успішно встановлено {title} та {number} залежностей.",
     "PackageUpdateCoreUpdateNeeded": "Оновлення доступне для {title}, але не може бути встановлене, оскільки вимагає оновлення основного програмного забезпечення щонайменше до {vmin}. Зараз ви використовуєте версію {vcur}.",
     "PackageUpdateCoreUnstable": "Оновлення доступне для {title}, але воно не може бути встановлене, оскільки вимагає версії ядра {vmin}, яка ще не є стабільною.",
@@ -2935,8 +2784,8 @@
     "UpdateCompleteAuto": "Оновлення успішно завершено. Перезапуск програми Foundry VTT.",
     "UpdateNoInternetError": "Foundry Virtual Tabletop потребує активного інтернет-з'єднання для оновлення.",
     "UpdateWebsiteUnreachableError": "Наразі ми не можемо зв'язатися з https://foundryvtt.com, будь ласка, спробуйте пізніше.",
+    "UpdateRequestRefusedError": "https://foundryvtt.com відхилив цей запит на оновлення. Це не проблема з вашим ліцензійним ключем. Будь ласка, спробуйте пізніше.",
     "UpdateWebsiteSlowWarning": "Схоже, https://foundryvtt.com зараз під великим навантаженням, рекомендуємо спробувати пізніше.",
-    "UpdateWarningWillDisable": "Це оновлення є новою основною версією програмного забезпечення Foundry Virtual Tabletop. Встановлення цього оновлення вимагатиме вимкнення деяких встановлених модулів, які ще не сумісні з цією версією.",
     "UpdateButtonDownload": "Завантажити оновлення {display}",
     "UpdateInfoAvailable": "Доступне оновлення для Foundry Virtual Tabletop {display}!",
     "UpdateNotAvailable": "На запитаному каналі оновлення наразі немає доступних оновлень програмного забезпечення.",
@@ -2960,7 +2809,7 @@
     "WorldMigrationInProcess": "Дані вашого світу переносяться для сумісності з {version}. Це може зайняти деякий час. Будь ласка, будьте терплячі та не закривайте програму.",
     "AdminAccess": "Потрібен доступ адміністратора",
     "AdminPasswordPrompt": "На цьому сервері наразі немає активної гри. Щоб отримати доступ до меню налаштувань, ви повинні надати пароль адміністратора сервера.",
-    "AdminPasswordForgot": "Якщо ви забули пароль адміністратора, адміністратор сервера може скинути його, <a href='https://foundryvtt.com/article/reset-admin-password/' target='_blank'>дотримуючись цих інструкцій</a>.",
+    "AdminCredentialsForgot": "Якщо ви забули ім'я користувача або пароль адміністратора, адміністратор сервера може скинути їх, <a href=\"https://foundryvtt.com/article/reset-admin-password/\" target=\"_blank\">дотримуючись цих інструкцій</a>.",
     "AdminLogIn": "Увійти",
     "AdminLogout": "Вийти з режиму адміністратора",
     "UPNPLabel": "Увімкнути UPnP",
@@ -2976,6 +2825,9 @@
     },
     "BACKUPS": {
       "Backup": "Резервна копія",
+      "BackupBeforeRestore": "Створити резервну копію поточного стану",
+      "BackupBeforeRestoreHint": "Створіть резервну копію пакунка в його поточному стані, щоб це відновлення саме можна було відкотити.",
+      "BackupBeforeRestoreNote": "Автоматична резервна копія перед відновленням",
       "BackingUp": "Виконується резервне копіювання",
       "BulkActions": "Масові дії",
       "Extracting": "Розпакування резервної копії",
@@ -3024,9 +2876,11 @@
       "RestoreLatest": "Відновити останню",
       "RestoreLatestBackup": "Відновити останню резервну копію",
       "RestoreBackupWarning": "Відновлення резервної копії призведе до стирання поточного стану пакунку. Цю дію неможливо скасувати. Бажаєте продовжити?",
+      "RestoreBackupWarningNoBackups": "Відновлення резервної копії зітре поточний стан пакунка. Цю дію неможливо скасувати. Бажаєте продовжити?",
       "RestoreBackupTitle": "Відновлення резервної копії для {title}",
       "RestoreBackupFailure": "Не вдалося відновити резервну копію для {title}. Перегляньте консоль (F12) для отримання додаткової інформації.",
       "RestoreBackupComplete": "Успішно відновлено {title} з резервної копії, зробленої {date}",
+      "RestoreBackupConfirmCodeInvalid": "Ви повинні ввести точний код, щоб підтвердити запит на відновлення резервної копії.",
       "RestoringSnapshot": "Відновлення знімка",
       "RestoreSnapshotFailure": "Не вдалося відновити знімок. Перегляньте консоль (F12) для отримання додаткової інформації.",
       "RestoreSnapshotComplete": "Знімок, зроблений {date}, успішно відновлено.",
@@ -3034,6 +2888,7 @@
       "RestoreSnapshotWarning": "Відновлення знімка скидає стан вашої інсталяції Foundry VTT до стану на момент створення знімка. Усі версії та стани світів буде відкочено. Цей процес неможливо скасувати.",
       "RestoreSnapshotUnchangedPackages": "<strong>1</strong> пакунок було додано після створення знімка, і він залишиться незмінним після відновлення знімка.",
       "RestoreSnapshotUnchangedPackagesPl": "<strong>{count}</strong> пакунків було додано після створення знімка, і вони залишаться незмінними після відновлення знімка.",
+      "RestoreSnapshotConfirmCodeInvalid": "Ви повинні ввести точний код, щоб підтвердити запит на відновлення знімка.",
       "SelectAll": "Вибрати всі",
       "Snapshot": "Знімок",
       "TakeBackup": "Зробити резервну копію",
@@ -3056,13 +2911,7 @@
         "module": "Створення знімків модулів",
         "system": "Створення знімків систем"
       },
-      "CannotRestoreUnusable": "Цю резервну копію неможливо відновити, оскільки це зробить пакунок непридатним для використання.",
-      "BackupBeforeRestore": "Створити резервну копію поточного стану",
-      "BackupBeforeRestoreHint": "Створіть резервну копію пакунка в його поточному стані, щоб це відновлення саме можна було відкотити.",
-      "BackupBeforeRestoreNote": "Автоматична резервна копія перед відновленням",
-      "RestoreBackupConfirmCodeInvalid": "Ви повинні ввести точний код, щоб підтвердити запит на відновлення резервної копії.",
-      "RestoreBackupWarningNoBackups": "Відновлення резервної копії зітре поточний стан пакунка. Цю дію неможливо скасувати. Бажаєте продовжити?",
-      "RestoreSnapshotConfirmCodeInvalid": "Ви повинні ввести точний код, щоб підтвердити запит на відновлення знімка."
+      "CannotRestoreUnusable": "Цю резервну копію неможливо відновити, оскільки це зробить пакунок непридатним для використання."
     },
     "COMPAT": {
       "Title": "Перегляд сумісності: {release}",
@@ -3099,41 +2948,27 @@
       },
       "ManifestWrongPackageType": "Указаний URL не вказує на {packageType}."
     },
+    "PROVIDER_FILTER": {
+      "Label": "Провайдери",
+      "Placeholder": "Пошук провайдерів"
+    },
+    "SYSTEM_FILTER": {
+      "Label": "Системи",
+      "Systems": "Потребує систему",
+      "RequiresN": "{count} систем",
+      "MODES": {
+        "installed": "Доступно для встановлених систем",
+        "none": "Без обмежень",
+        "specific": "Потребує певної системи"
+      }
+    },
     "UPDATE_NOTES": {
       "Title": "Нотатки релізу: {release}",
       "FullList": "Дивіться <a href=\"{url}\" target=\"_blank\">повний список</a> нотаток релізу.",
       "BeginDownload": "Почати завантаження",
       "NewGenerationHint": "Розгляньте можливість створення знімка всіх встановлених пакунків перед оновленням на випадок, якщо вам потрібно буде відкотитися.",
       "PreviewCompatibilityHint": "Використовуючи кнопку 'переглянути сумісність' нижче, ви можете перевірити, чи всі ваші світи, системи та модулі підтримуються у Foundry Virtual Tabletop версії {version}."
-    },
-    "AdminCredentialsForgot": "Якщо ви забули ім'я користувача або пароль адміністратора, адміністратор сервера може скинути їх, <a href=\"https://foundryvtt.com/article/reset-admin-password/\" target=\"_blank\">дотримуючись цих інструкцій</a>.",
-    "GoBack": "Назад",
-    "PROVIDER_FILTER": {
-      "Label": "Провайдери",
-      "Placeholder": "Пошук провайдерів"
-    },
-    "PackageDependenciesUnavailable": "Цей світ неможливо створити, оскільки такі необхідні залежності недоступні для встановлення:",
-    "PackageDependencyUnlisted": "Цей пакунок не внесено до списку.",
-    "PackageOwnershipUnknown": "Власність невідома",
-    "PackageOwnershipUnknownHint": "Ваші права на пакунок не вдалося отримати з foundryvtt.com, тому невідомо, чи є ви власником цього пакунка.",
-    "PackageVisOwned": "Пакунки у власності",
-    "SYSTEM_FILTER": {
-      "Label": "Системи",
-      "MODES": {
-        "installed": "Доступно для встановлених систем",
-        "none": "Без обмежень",
-        "specific": "Потребує певної системи"
-      },
-      "RequiresN": "{count} систем",
-      "Systems": "Потребує систему"
-    },
-    "ShuttingDown": {
-      "Confirm": "Ви впевнені, що хочете вимкнути сервер?",
-      "Message": "Сервер вимикається. Щоб отримати доступ знову, його потрібно буде перезапустити.",
-      "Title": "Вимкнення",
-      "Unavailable": "Сервер ще недоступний. Переконайтеся, що його перезапущено, або спробуйте ще раз за кілька секунд."
-    },
-    "UpdateRequestRefusedError": "https://foundryvtt.com відхилив цей запит на оновлення. Це не проблема з вашим ліцензійним ключем. Будь ласка, спробуйте пізніше."
+    }
   },
   "THEME.foundry": "Foundry Virtual Tabletop",
   "THEME.fantasy": "Класичне фентезі",
@@ -3152,6 +2987,30 @@
     "Compatibility": {
       "Label": "Сумісність",
       "Hint": "Ви можете за бажанням вказати, що цей пакунок сумісний лише з певним діапазоном версій програмного забезпечення Foundry Virtual Tabletop. Сумісність може бути оголошена для конкретної версії збірки, наприклад, \"13.339\", або для цілого покоління, наприклад, \"13\"."
+    },
+    "TAGS": {
+      "adventures": "Пригоди",
+      "ai-content": "Містить контент зі ШІ",
+      "ai-tools": "Інструменти ШІ",
+      "analytics": "Аналітика та відстеження",
+      "archived": "Архівовано",
+      "audio": "Покращення звуку",
+      "automation": "Посилення автоматизації",
+      "chat": "Чат та повідомлення",
+      "combat": "Покращення бою",
+      "content": "Пакунки контенту",
+      "dice": "Кидання кубиків",
+      "importer": "Імпортери контенту",
+      "integration": "Зовнішні інтеграції",
+      "journal": "Журнали та нотатки",
+      "overhaul": "Глобальні переробки або набори функцій",
+      "paid-features": "Містить платні функції",
+      "patches": "Виправлення або латки",
+      "sheets": "Листи акторів та предметів",
+      "tools": "Інструменти та керування",
+      "translation": "Переклад та локалізація",
+      "visuals": "Візуальні ефекти",
+      "zero-ai": "Без контенту зі ШІ"
     },
     "TagJavaScript": "JavaScript",
     "TagCSS": "CSS",
@@ -3273,30 +3132,6 @@
         "maximum.label": "Максимальна версія"
       },
       "dataPath.label": "Шлях до даних"
-    },
-    "TAGS": {
-      "adventures": "Пригоди",
-      "ai-content": "Містить контент зі ШІ",
-      "ai-tools": "Інструменти ШІ",
-      "analytics": "Аналітика та відстеження",
-      "archived": "Архівовано",
-      "audio": "Покращення звуку",
-      "automation": "Посилення автоматизації",
-      "chat": "Чат та повідомлення",
-      "combat": "Покращення бою",
-      "content": "Пакунки контенту",
-      "dice": "Кидання кубиків",
-      "importer": "Імпортери контенту",
-      "integration": "Зовнішні інтеграції",
-      "journal": "Журнали та нотатки",
-      "overhaul": "Глобальні переробки або набори функцій",
-      "paid-features": "Містить платні функції",
-      "patches": "Виправлення або латки",
-      "sheets": "Листи акторів та предметів",
-      "tools": "Інструменти та керування",
-      "translation": "Переклад та локалізація",
-      "visuals": "Візуальні ефекти",
-      "zero-ai": "Без контенту зі ШІ"
     }
   },
   "PACKAGECONFIG": {
@@ -3319,14 +3154,14 @@
     "SelectUser": "Обрати користувача",
     "UserKey": "Пароль користувача",
     "AuthAdmin": "Ви автентифіковані як користувач-адміністратор сервера.",
+    "AuthRequired": "Вам потрібно буде автентифікуватися як адміністратор сервера.",
     "ErrorMustSelectUser": "Ви повинні обрати користувача для входу.",
     "ErrorUserDoesNotExist": "Запитаний користувач \"{user}\" не існує!",
     "ErrorInvalidPassword": "Невірний пароль для {user}!",
+    "ErrorTooManyAttempts": "Забагато невдалих спроб входу для {user}. Будь ласка, спробуйте ще раз за кілька хвилин.",
     "ErrorBanned": "{user} не має дозволу на доступ до цього світу!",
     "LoginSuccess": "Вхід як {user} успішний, приєднуємося до гри!",
-    "WorldPendingSetup": "Цей світ ще не готовий. Будь ласка, зачекайте, поки Ігромайстер увійде та завершить налаштування, перш ніж намагатися приєднатися.",
-    "AuthRequired": "Вам потрібно буде автентифікуватися як адміністратор сервера.",
-    "ErrorTooManyAttempts": "Забагато невдалих спроб входу для {user}. Будь ласка, спробуйте ще раз за кілька хвилин."
+    "WorldPendingSetup": "Цей світ ще не готовий. Будь ласка, зачекайте, поки Ігромайстер увійде та завершить налаштування, перш ніж намагатися приєднатися."
   },
   "SHEETS.ConfigureSheet": "Налаштування Аркуша",
   "SHEETS.ConfigureTitle": "{prefix}: Конфігурація аркуша",
@@ -3411,7 +3246,7 @@
   "PERMISSION.ConfigureHint": "Налаштування дозволених дій, для Користувачів кожної ролі.",
   "PERMISSION.Instructions": "Виберіть, яка роль користувача має дозвіл виконувати дії. Зверніть увагу, що деякі дії не можна вимкнути для Майстрів Гри. Деякі зміни можуть не набути чинності, поки гра не буде перезавантажена.",
   "PERMISSION.Permission": "Дозволи",
-  "PERMISSION.Setting": "Permissions",
+  "PERMISSION.Setting": "Дозволи",
   "PERMISSION.Permissions": "Дозволи Ролі Користувача",
   "PERMISSION.Reset": "Скинути",
   "PERMISSION.Submit": "Зберегти Налаштування",
@@ -3433,8 +3268,8 @@
   "PERMISSION.FilesUploadHint": "Дозволити користувачам з цією роллю завантажувати файли на сервер, використовуючи Файловий Менеджер.",
   "PERMISSION.JournalCreate": "Створення Записів Журналу",
   "PERMISSION.JournalCreateHint": "Дозволити користувачам із цією роллю створювати нові Записи Журналу в відповідній вкладці.",
-  "PERMISSION.MacroScript": "Використовувати Макроси",
-  "PERMISSION.MacroScriptHint": "Дозволити користувачам з цією роллю використовувати JavaScript макроси з доступом до API.",
+  "PERMISSION.MacroScript": "Змінювати скриптові макроси та виконувати скриптові поведінки регіонів",
+  "PERMISSION.MacroScriptHint": "Дозволити користувачам з цією роллю створювати, оновлювати та видаляти JavaScript макроси з доступом до API Foundry VTT, а також виконувати скрипти в поведінках регіонів.",
   "PERMISSION.ManualRolls": "Робити Ручні Кидки",
   "PERMISSION.ManualRollsHint": "Дозвольте користувачам з цією роллю вводити кидки вручну.",
   "PERMISSION.MessageWhisper": "Приватні Повідомлення",
@@ -3445,8 +3280,8 @@
   "PERMISSION.PingCanvasHint": "Дозволити користувачам з цією роллю привертати увагу до точки на полотні з анімацією пінгу.",
   "PERMISSION.PlaylistCreate": "Створювати Плейлисти",
   "PERMISSION.PlaylistCreateHint": "Дозволити користувачам із цією роллю створювати нові плейлисти у Світі.",
-  "PERMISSION.RegionCreate": "Create Regions",
-  "PERMISSION.RegionCreateHint": "Allow users with this role to create regions.",
+  "PERMISSION.RegionCreate": "Створювати регіони",
+  "PERMISSION.RegionCreateHint": "Дозволити користувачам із цією роллю створювати регіони.",
   "PERMISSION.SettingsModify": "Змінити Параметри Налаштувань",
   "PERMISSION.SettingsModifyHint": "Дозволити користувачам з цією роллю змінювати налаштування гри та вмикати чи вимикати модулі.",
   "PERMISSION.ShowCursor": "Показувати Курсор Миші",
@@ -3466,11 +3301,11 @@
   "PERMISSION.WarningNoCreate": "У вас недостатньо прав для створення {document}.",
   "PLACEABLE_PALETTE": {
     "Apply": "Застосувати",
+    "CannotApplyToLocked": "Ви не можете застосувати палітру до заблокованих об'єктів.",
     "CloneSettings": "Клонувати",
     "MultipleValues": "<Кілька значень>",
     "Selected": "Палітра {document}: редагування [{count}]",
-    "Title": "Палітра {document}: пресет",
-    "CannotApplyToLocked": "Ви не можете застосувати палітру до заблокованих об'єктів."
+    "Title": "Палітра {document}: пресет"
   },
   "REGION": {
     "TABS": {
@@ -3504,8 +3339,8 @@
           "hint": "Верхня межа діапазону висот."
         },
         "topInclusive": {
-          "hint": "Чи входить верхня межа до діапазону висот?",
-          "label": "Верхня межа включена"
+          "label": "Верхня межа включена",
+          "hint": "Чи входить верхня межа до діапазону висот?"
         }
       },
       "attachment": {
@@ -3519,14 +3354,8 @@
           "label": "Обмежений",
           "hint": "Налаштуйте, чи обмежуються фігури цього регіону стінами."
         },
-        "type.label": "Restricted By",
-        "priority.label": "Priority Threshold",
-        "priority": {
-          "label": "Поріг пріоритету"
-        },
-        "type": {
-          "label": "Обмежено"
-        }
+        "type.label": "Обмежено",
+        "priority.label": "Поріг пріоритету"
       },
       "behaviors": {
         "label": "Поведінки",
@@ -3536,6 +3365,14 @@
         "label": "Видимість",
         "hint": "Налаштувати видимість регіону."
       },
+      "hidden": {
+        "label": "Прихований",
+        "hint": "Приховати регіон від гравців і деактивувати його поведінки."
+      },
+      "locked": {
+        "label": "Заблокований",
+        "hint": "Заборонити взаємодію з полотном та редагування через палітру, а також приховувати регіон, коли видимість налаштовано на показ лише незаблокованих регіонів."
+      },
       "highlightMode": {
         "label": "Режим підсвічування",
         "hint": "Налаштуйте, чи підсвічувати справжні фігури чи клітинки сітки, покриті регіоном."
@@ -3543,26 +3380,17 @@
       "displayMeasurements": {
         "label": "Показувати вимірювання",
         "hint": "Налаштуйте, чи показувати вимірювання для регіону."
-      },
-      "hidden": {
-        "hint": "Приховати регіон від гравців і деактивувати його поведінки.",
-        "label": "Прихований"
-      },
-      "locked": {
-        "hint": "Заборонити взаємодію з полотном та редагування через палітру, а також приховувати регіон, коли видимість налаштовано на показ лише незаблокованих регіонів.",
-        "label": "Заблокований"
       }
     },
     "ACTIONS": {
       "create": "Створити регіон",
       "update": "Оновити регіон",
       "delete": "Видалити регіон",
-      "behaviorCreate": "Створити поведінку",
+      "behaviorAdd": "Додати поведінку",
       "behaviorEdit": "Редагувати поведінку",
       "behaviorDelete": "Видалити поведінку",
       "behaviorEnable": "Увімкнути поведінку",
-      "behaviorDisable": "Вимкнути поведінку",
-      "behaviorAdd": "Додати поведінку"
+      "behaviorDisable": "Вимкнути поведінку"
     },
     "VISIBILITY": {
       "LAYER_UNLOCKED": {
@@ -3590,26 +3418,11 @@
       }
     },
     "RESTRICTION_TYPES": {
-      "light.label": "Light-blocking Walls and Darkness Sources with Priority ≥ Threshold",
-      "darkness.label": "Darkness-blocking Walls and Light Sources with Priority > Threshold",
-      "sight.label": "Sight-blocking Walls and Darkness Sources with Priority ≥ Threshold",
-      "sound.label": "Sound-blocking Walls",
-      "move.label": "Movement-blocking Walls",
-      "darkness": {
-        "label": "Стіни, що блокують темряву, та джерела світла з пріоритетом > порога"
-      },
-      "light": {
-        "label": "Стіни, що блокують світло, та джерела темряви з пріоритетом ≥ порога"
-      },
-      "move": {
-        "label": "Стіни, що блокують переміщення"
-      },
-      "sight": {
-        "label": "Стіни, що блокують зір, та джерела темряви з пріоритетом ≥ порога"
-      },
-      "sound": {
-        "label": "Стіни, що блокують звук"
-      }
+      "light.label": "Стіни, що блокують світло, та джерела темряви з пріоритетом ≥ порога",
+      "darkness.label": "Стіни, що блокують темряву, та джерела світла з пріоритетом > порога",
+      "sight.label": "Стіни, що блокують зір, та джерела темряви з пріоритетом ≥ порога",
+      "sound.label": "Стіни, що блокують звук",
+      "move.label": "Стіни, що блокують переміщення"
     },
     "EVENTS": {
       "regionBoundary": {
@@ -3683,7 +3496,6 @@
     },
     "NOTIFICATIONS": {
       "PlacedRegionRotationNotAllowed": "Вам не дозволено повертати фігуру розміщеного регіону.",
-      "PlacedRegionNotAttachedToToken": "The placed Region must be attached to a Token.",
       "CopiedShape": "Фігуру регіону скопійовано.",
       "CutShape": "Фігуру регіону вирізано.",
       "PastedShape": "Фігуру регіону вставлено.",
@@ -3763,29 +3575,29 @@
         }
       },
       "changeLevel": {
-        "Confirm": "Бажаєте перемістити {token} на {level}?",
-        "ConfirmSelect": "Виберіть рівень, на який хочете перемістити {token}.",
-        "Move": "Перемістити",
-        "MoveDown": "Перемістити вниз",
-        "MoveUp": "Перемістити вгору",
-        "ConfirmDisabled": "{token} не можна перемістити на інший рівень з його поточної позиції.",
-        "DoNotMove": "Не переміщувати",
         "FIELDS": {
           "movementActions": {
-            "hint": "Визначає, які дії переміщення токен може використовувати для зміни рівня. Якщо жодної дії не вибрано, дозволено всі дії переміщення.",
-            "label": "Дозволені дії переміщення"
+            "label": "Дозволені дії переміщення",
+            "hint": "Визначає, які дії переміщення токен може використовувати для зміни рівня. Якщо жодної дії не вибрано, дозволено всі дії переміщення."
           }
         },
         "Level": "Цільовий рівень",
-        "MovementAction": "Дія переміщення"
+        "MovementAction": "Дія переміщення",
+        "Confirm": "Бажаєте перемістити {token} на {level}?",
+        "ConfirmSelect": "Виберіть рівень, на який хочете перемістити {token}.",
+        "ConfirmDisabled": "{token} не можна перемістити на інший рівень з його поточної позиції.",
+        "Move": "Перемістити",
+        "MoveDown": "Перемістити вниз",
+        "MoveUp": "Перемістити вгору",
+        "DoNotMove": "Не переміщувати"
       },
       "defineSurface": {
         "FIELDS": {
-          "placement.label": "Placement",
-          "light.label": "Restricts Light and Darkness",
-          "move.label": "Restricts Movement",
-          "sight.label": "Restricts Sight",
-          "sound.label": "Restricts Sound",
+          "placement.label": "Розміщення",
+          "light.label": "Обмежує світло й темряву",
+          "move.label": "Обмежує переміщення",
+          "sight.label": "Обмежує зір",
+          "sound.label": "Обмежує звук",
           "occlusion": {
             "label": "Затулення",
             "hint": "Коли контрольований або виявлений токен перебуває під поверхнею, тайли з режимом затулення «Поверхня» тьмяніють, якщо вони на цій поверхні або вище, як і текстури фону та переднього плану. Для поверхонь на верхівці тривимірного регіону тьмяніння застосовується лише тоді, коли токен також перебуває на нижній висоті регіону або вище. Наведення на регіон або натискання клавіші «Підсвітити об'єкти» також запускає цей ефект."
@@ -3795,38 +3607,14 @@
             "hint": "Частково відкривайте видиму область цієї піднятої поверхні для спостерігачів знизу й ззовні. Відкрита область залежить від кута між спостерігачем і межею поверхні: вона зменшується, коли кут стає крутішим. Ця опція корисна для дахів, балконів та інших надземних платформ."
           },
           "culling": {
-            "hint": "Приховувати некеровані токени поза поточно переглянутим рівнем у поданні Ігромайстра або коли зір токена вимкнено. Поверхні на задньому плані приховують токени нижче за них, тоді як поверхні на передньому плані приховують токени на них або вище.",
-            "label": "Відсікати токени"
-          },
-          "light": {
-            "label": "Обмежує світло й темряву"
-          },
-          "move": {
-            "label": "Обмежує переміщення"
-          },
-          "placement": {
-            "label": "Розміщення"
-          },
-          "sight": {
-            "label": "Обмежує зір"
-          },
-          "sound": {
-            "label": "Обмежує звук"
+            "label": "Відсікати токени",
+            "hint": "Приховувати некеровані токени поза поточно переглянутим рівнем у поданні Ігромайстра або коли зір токена вимкнено. Поверхні на задньому плані приховують токени нижче за них, тоді як поверхні на передньому плані приховують токени на них або вище."
           }
         },
         "PLACEMENTS": {
-          "bottom.label": "Bottom",
-          "top.label": "Top",
-          "both.label": "Bottom and Top",
-          "both": {
-            "label": "Низ і верх"
-          },
-          "bottom": {
-            "label": "Низ"
-          },
-          "top": {
-            "label": "Верх"
-          }
+          "bottom.label": "Низ",
+          "top.label": "Верх",
+          "both.label": "Низ і верх"
         }
       },
       "displayScrollingText": {
@@ -3899,71 +3687,42 @@
           },
           "choice": {
             "label": "Дозволити вибір",
-            "hint": "Дозволити користувачеві, який перемістив токен, обирати, чи телепортувати його."
+            "hint": "Дозволити користувачеві, який перемістив токен, обирати, чи телепортувати його. Якщо налаштовано кілька регіонів призначення, користувач може обирати регіон призначення, якщо цей телепортер розкрито або користувач є ІМ."
           },
           "revealed": {
             "label": "Розкрито",
             "hint": "Розкрити призначення цього телепортера для всіх."
           },
           "dialog.revealed": {
-            "label": "Dialog (Revealed)",
-            "hint": "The text that is displayed in the confirmation dialog if the destination(s) are revealed or the User is a GM. {token} is replaced by the Token's name. {region} is replaced by the destination Region's name unless this teleporter has multiple destinations. {scene} is replaced by the destination Scene's name unless this teleporter has destinations in different Scenes."
+            "label": "Діалог (розкрито)",
+            "hint": "Текст, який відображається в діалозі підтвердження, якщо призначення розкрито або користувач є ІМ. {token} замінюється назвою токена. {region} замінюється назвою регіону призначення, якщо цей телепортер не має кількох призначень. {scene} замінюється назвою сцени призначення, якщо телепортер не має призначень у різних сценах."
           },
           "dialog.unrevealed": {
-            "label": "Dialog (Unrevealed)",
-            "hint": "The text that is displayed in the confirmation dialog if the destination(s) are unrevealed and the User is not a GM. {token} is replaced by the Token's name."
+            "label": "Діалог (не розкрито)",
+            "hint": "Текст, який відображається в діалозі підтвердження, якщо призначення не розкрито, а користувач не є ІМ. {token} замінюється назвою токена."
           },
           "transition.type": {
-            "label": "Transition Type",
-            "hint": "The type of transition animation that is played when a Token is teleported."
+            "label": "Тип переходу",
+            "hint": "Тип анімації переходу, яка відтворюється під час телепортації токена."
           },
           "transition.duration": {
-            "label": "Transition Duration",
-            "hint": "The duration of the transition animation in milliseconds."
-          },
-          "dialog": {
-            "revealed": {
-              "hint": "Текст, який відображається в діалозі підтвердження, якщо призначення розкрито або користувач є ІМ. {token} замінюється назвою токена. {region} замінюється назвою регіону призначення, якщо цей телепортер не має кількох призначень. {scene} замінюється назвою сцени призначення, якщо телепортер не має призначень у різних сценах.",
-              "label": "Діалог (розкрито)"
-            },
-            "unrevealed": {
-              "hint": "Текст, який відображається в діалозі підтвердження, якщо призначення не розкрито, а користувач не є ІМ. {token} замінюється назвою токена.",
-              "label": "Діалог (не розкрито)"
-            }
-          },
-          "transition": {
-            "duration": {
-              "hint": "Тривалість анімації переходу в мілісекундах.",
-              "label": "Тривалість переходу"
-            },
-            "type": {
-              "hint": "Тип анімації переходу, яка відтворюється під час телепортації токена.",
-              "label": "Тип переходу"
-            }
+            "label": "Тривалість переходу",
+            "hint": "Тривалість анімації переходу в мілісекундах."
           }
         },
         "PLACEMENTS": {
-          "random.label": "Random",
-          "center.label": "Center",
-          "relative.label": "Relative",
-          "center": {
-            "label": "Центр"
-          },
-          "random": {
-            "label": "Випадково"
-          },
-          "relative": {
-            "label": "Відносно"
-          }
+          "random.label": "Випадково",
+          "center.label": "Центр",
+          "relative.label": "Відносно"
         },
         "Confirm": "Бажаєте телепортувати {token}?",
+        "ConfirmDisabled": "{token} не можна телепортувати з його поточної позиції.",
         "ConfirmRevealed": "Бажаєте телепортувати {token} до {region} у сцені {scene}?",
         "ConfirmSelectSameScene": "Виберіть у сцені {scene} пункт призначення, куди хочете телепортувати {token}.",
         "ConfirmSelectDifferentScene": "Виберіть пункт призначення, куди хочете телепортувати {token}.",
         "ConfirmSelectOption": "{region} у сцені {scene}",
-        "ConfirmDisabled": "{token} не можна телепортувати з його поточної позиції.",
-        "DoNotTeleport": "Не телепортувати",
-        "Teleport": "Телепортувати"
+        "Teleport": "Телепортувати",
+        "DoNotTeleport": "Не телепортувати"
       },
       "toggleBehavior": {
         "FIELDS": {
@@ -3987,7 +3746,7 @@
   "SIDEBAR.NavLabel": "Вкладки бічної панелі",
   "SIDEBAR.TabJournal": "Журнал",
   "SIDEBAR.TabCompendium": "Пакунки збірників",
-  "SIDEBAR.TabPlaceables": "Placeables",
+  "SIDEBAR.TabPlaceables": "Розміщувані об'єкти",
   "SIDEBAR.TabSettings": "Налаштування гри",
   "SIDEBAR.TabTables": "Таблиці кидків",
   "SIDEBAR.TokenArt": "Переглянути зображення токена",
@@ -4000,6 +3759,7 @@
   "SIDEBAR.CollapseToggle": "Згорнути або розгорнути",
   "SIDEBAR.Delete": "Видалити",
   "SIDEBAR.DeleteWarning": "Цей {type} буде остаточно видалено і не може бути відновлено.",
+  "SIDEBAR.DeleteManyWarning": "{count} {type} буде остаточно видалено без можливості відновлення.",
   "SIDEBAR.Duplicate": "Дублювати",
   "SIDEBAR.Edit": "Редагувати",
   "SIDEBAR.Export": "Експортувати дані",
@@ -4009,7 +3769,7 @@
   "SIDEBAR.Documentation": "Документація Foundry VTT",
   "SIDEBAR.Wiki": "Вікі спільноти Foundry VTT",
   "SIDEBAR.ACTIONS.CREATE": {
-    "ActiveEffect": "Create Active Effect",
+    "ActiveEffect": "Створити активний ефект",
     "Actor": "Створити актора",
     "Adventure": "Створити пригоду",
     "Cards": "Створити стос карт",
@@ -4023,59 +3783,65 @@
     "Scene": "Створити сцену"
   },
   "SIDEBAR.COMPENDIUM.LABELS": {
-    "Ownership": "Нестандартна власність",
+    "Ownership": "Приховано від гравців",
     "Locked": "Заблоковано"
   },
   "SIDEBAR.PLACEABLES": {
     "ACTIONS": {
-      "ChangeLevel": "Change Level",
-      "Clear": "Clear",
-      "Configure": "Configure",
-      "Create": "Create {name}",
-      "Delete": "Delete",
-      "Hidden": "Hidden",
-      "Hide": "Hide",
-      "InLevel": "Included in Level",
-      "Lock": "Lock",
-      "Locked": "Locked",
-      "NotInLevel": "Not Included in Level",
-      "Show": "Show",
-      "Unlock": "Unlock",
-      "Unlocked": "Unlocked",
-      "Visible": "Visible"
+      "ChangeLevel": "Змінити рівень",
+      "Clear": "Очистити",
+      "Hidden": "Прихований",
+      "Hide": "Приховати",
+      "InLevel": "Входить до рівня",
+      "Lock": "Заблокувати",
+      "Locked": "Заблокований",
+      "NotInLevel": "Не входить до рівня",
+      "Show": "Показати",
+      "Unlock": "Розблокувати",
+      "Unlocked": "Розблокований",
+      "Visible": "Видимий"
     },
     "Categories": {
-      "NoAuthor": "No Author",
-      "NoLevel": "No Level"
+      "Player": "У власності гравця",
+      "Gamemaster": "У власності Ігромайстра",
+      "NoAuthor": "Без автора",
+      "NoLevel": "Без рівня"
     },
     "Meta": {
-      "empty": "Empty",
-      "visible": "Visible to some players",
-      "hidden": "Hidden from players",
-      "locked": "Locked"
+      "empty": "Порожньо",
+      "visible": "Видимий для деяких гравців",
+      "hidden": "Приховано від гравців",
+      "attachedToToken": "Прикріплено до токена",
+      "attachedToHiddenToken": "Прикріплено до прихованого токена",
+      "locked": "Заблоковано"
     },
     "Filter": {
       "ACTIONS": {
-        "Clear": "Clear"
+        "Clear": "Очистити"
       },
-      "Bottom": "Bottom",
-      "Title": "Advanced Filter",
-      "Level": "Filter by Level",
-      "Tooltip": "Advanced Filters. Right-click to clear.",
-      "Top": "Top"
+      "Any": "Будь-який",
+      "Yes": "Так",
+      "No": "Ні",
+      "Bottom": "Низ",
+      "Title": "Розширений фільтр",
+      "Level": "Фільтр за рівнем",
+      "Tooltip": "Розширені фільтри. Клацніть правою кнопкою, щоб очистити.",
+      "Top": "Верх",
+      "Viewed": "Лише переглянуті"
     },
     "Search": {
-      "placeholder": "Filter {name}"
+      "placeholder": "Фільтр {name}"
     },
     "WALLS": {
-      "door": "Doors",
-      "ethereal": "Ethereal Walls",
-      "filterByCategory": "Filter by Category",
-      "invisible": "Invisible Walls",
-      "normal": "Normal Walls",
-      "secret": "Secret Doors",
-      "terrain": "Terrain Walls",
-      "window": "Windows"
+      "door": "Двері",
+      "ethereal": "Ефемерні стіни",
+      "filterByCategory": "Фільтр за категорією",
+      "invisible": "Невидимі стіни",
+      "normal": "Звичайні стіни",
+      "secret": "Приховані двері",
+      "terrain": "Стіни рельєфу",
+      "window": "Вікна",
+      "blank": "Порожні стіни"
     }
   },
   "SIDEBAR.SETTINGS": {
@@ -4149,7 +3915,9 @@
     "AnimateSettingHint": "Відображати анімацію в стилі рулетки при витягуванні з таблиці кидків.",
     "DrawFlavor": "Витягує результат з таблиці {name}",
     "DrawFlavorPlural": "Витягує {number} результатів з таблиці {name}",
+    "DrawMaximumIterations": "Не вдалося витягти доступний запис із таблиці {name}, досягнуто максимальну кількість ітерацій.",
     "NoAvailableResults": "Немає доступних результатів, які можна витягнути з цієї таблиці.",
+    "NoPossibleResults": "З цієї таблиці та формули неможливо отримати жодних результатів.",
     "Result": "Результат",
     "ResultDescription": "Опис результату",
     "SHEETS": {
@@ -4180,9 +3948,7 @@
       "formula.label": "Формула кидка",
       "replacement.label": "Витягувати з заміною",
       "displayRoll.label": "Відображати формулу кидка в чаті"
-    },
-    "DrawMaximumIterations": "Не вдалося витягти доступний запис із таблиці {name}, досягнуто максимальну кількість ітерацій.",
-    "NoPossibleResults": "З цієї таблиці та формули неможливо отримати жодних результатів."
+    }
   },
   "TABLE_RESULT": {
     "Details": "Деталі",
@@ -4200,19 +3966,17 @@
       "documentUuid.label": "Посилання на документ",
       "weight.label": "Вага",
       "range.label": "Діапазон",
-      "description": {
-        "label": "Опис"
-      }
+      "description.label": "Опис"
     }
   },
   "TILE.ConfigTitle": "Конфігурація тайла",
   "TILE.Dimensions": "Розміри",
-  "TILE.Anchor": "Tile Anchor",
+  "TILE.Anchor": "Якір тайла",
   "TILE.Scale": "Масштаб тайла",
   "TILE.ScaleHint": "Налаштуйте масштаб зображення по осі X або Y. Зображення може виходити за межі своєї рамки. Від'ємні значення перевертатимуть зображення.",
   "TILE.OcclusionModeNone": "Немає (завжди видимий)",
   "TILE.OcclusionModeFade": "Згасання (весь тайл)",
-  "TILE.OcclusionModeSurface": "Surface",
+  "TILE.OcclusionModeSurface": "Поверхня",
   "TILE.OcclusionModeRadial": "Радіальний (навколо токена)",
   "TILE.OcclusionModeVision": "Бачення (поле зору токена)",
   "TILE.VideoOptions": "Параметри відео",
@@ -4228,9 +3992,13 @@
     "position": "Позиція",
     "appearance": "Вигляд",
     "overhead": "Над об'єктами",
-    "video": "Video"
+    "video": "Відео"
   },
   "TILE.FIELDS": {
+    "hidden": {
+      "label": "Прихований",
+      "hint": "Приховати цей тайл від гравців."
+    },
     "sort.label": "Сортування",
     "texture": {
       "src.label": "Зображення або відео тайла",
@@ -4238,28 +4006,28 @@
       "scaleY.label": "Вертикально",
       "tint.label": "Колір відтінку",
       "alphaThreshold": {
-        "label": "Alpha Threshold",
-        "hint": "Pixels in the Tile image with alpha values below this threshold do not restrict light or weather and do not trigger hover fading."
+        "label": "Поріг альфа-каналу",
+        "hint": "Пікселі зображення тайла зі значеннями альфа нижче цього порога не обмежують світло чи погоду та не викликають тьмяніння при наведенні."
       }
     },
     "alpha.label": "Непрозорість тайла",
     "name": {
-      "hint": "An optional name to help identify the Tile.",
-      "label": "Name"
+      "hint": "Необов'язкова назва, яка допомагає ідентифікувати тайл.",
+      "label": "Назва"
     },
     "occlusion": {
-      "modes.label": "Occlusion Modes",
+      "modes.label": "Режими затулення",
       "alpha.label": "Альфа оклюзії"
     },
     "OCCLUSION_MODES": {
-      "FADE.label": "Fade",
-      "NONE.label": "None",
-      "RADIAL.label": "Radial",
-      "SURFACE.label": "Surface",
+      "FADE.label": "Згасання",
+      "NONE.label": "Немає",
+      "RADIAL.label": "Радіальний",
+      "SURFACE.label": "Поверхня",
       "VISION.label": "Бачення"
     },
     "restrictions": {
-      "label": "Restrictions",
+      "label": "Обмеження",
       "light": {
         "label": "Обмежує світло",
         "hint": "Чи блокуються джерела світла залежно від їх висоти відносно висоти цього тайла?"
@@ -4333,11 +4101,15 @@
   "TOKEN.BarAttributes": "Панелі атрибутів",
   "TOKEN.BarValues": "Окремі значення",
   "TOKEN.DeleteCombatantWarning": "Ви видаляєте токен, який бере участь у бою. Його учасник бою буде остаточно видалений.",
-  "TOKEN.DeleteAttachedRegionWarning": "You are deleting a Token that has a Region attached to it. Its attached Region(s) will be permanently deleted.",
-  "TOKEN.Size": "Size",
-  "TOKEN.Anchor": "Anchor",
+  "TOKEN.DeleteAttachedRegionWarning": "Ви видаляєте токен, до якого прикріплено регіон. Прикріплені до нього регіони буде остаточно видалено.",
+  "TOKEN.Size": "Розмір",
+  "TOKEN.Anchor": "Якір",
   "TOKEN.AnchorHint": "Усталений якір (0.5, 0.5) знаходиться в центрі зображення токена.",
   "TOKEN.ImageAlts": "Альтернативні токени актора",
+  "TOKEN.ImageCycleNext": "Наступне зображення токена",
+  "TOKEN.ImageCyclePrev": "Попереднє зображення токена",
+  "TOKEN.ImagePreview": "Попередній перегляд зображення токена",
+  "TOKEN.ImagePathOverridden": "Це зображення заміщено текстурою суб'єкта динамічного кільця токена.",
   "TOKEN.Mirror": "Віддзеркалити зображення",
   "TOKEN.MirrorX": "Горизонтально",
   "TOKEN.MirrorY": "Вертикально",
@@ -4348,7 +4120,7 @@
   "TOKEN.WarningNoActor": "Цей токен посилається на актора, який більше не існує у світі.",
   "TOKEN.WarningNoVision": "На цій сцені немає токена, який надає вам видимість цієї області.",
   "TOKEN.PROTOTYPE": {
-    "OverridesWarning": "This field is defined by Prototype Token Overrides and cannot be edited directly."
+    "OverridesWarning": "Це поле визначено перевизначеннями прототипу токена і не може бути відредаговано безпосередньо."
   },
   "TOKEN.TABS": {
     "identity": "Ідентифікація",
@@ -4363,16 +4135,25 @@
     "advanced": "Розширені параметри"
   },
   "TOKEN.NOTIFICATIONS": {
-    "PlacedTokenRotationNotAllowed": "You are not allowed to rotate the placed Token."
+    "PlacedTokenRotationNotAllowed": "Вам не дозволено повертати розміщений токен."
   },
   "TOKEN.FIELDS": {
     "name.label": "Назва токена",
+    "hidden": {
+      "label": "Прихований",
+      "hint": "Приховати цей токен від гравців."
+    },
+    "locked": {
+      "label": "Заблокований",
+      "hint": "Заборонити переміщення цього токена на полотні."
+    },
     "sort.label": "Сортування",
-    "width.label": "X-Size",
-    "height.label": "Y-Size",
-    "depth.label": "Z-Size",
-    "level.label": "Level",
+    "width.label": "X-розмір",
+    "height.label": "Y-розмір",
+    "depth.label": "Z-розмір",
+    "level.label": "Рівень",
     "movementAction.label": "Дія переміщення",
+    "movementAction.hint": "Коли вибрано «За замовчуванням», дія переміщення для цього токена визначається автоматично.",
     "actorId.label": "Представлений актор",
     "actorLink.label": "Прив'язати дані актора",
     "displayName.label": "Відображуване ім'я",
@@ -4614,7 +4395,7 @@
   "TOKEN.DetectionMode": "Режим Виявлення",
   "TOKEN.DetectionRange": "Діапазон",
   "TOKEN.DetectionEnabled": "Увімкнено",
-  "TOKEN.DetectionOverride": "Override Detection Mode",
+  "TOKEN.DetectionOverride": "Перевизначити режим виявлення",
   "TOKEN.DetectionRemove": "Видалити Режим Видалення",
   "TOKEN.RING": {
     "EFFECTS": {
@@ -4664,11 +4445,11 @@
     },
     "NOTIFICATIONS": {
       "PLAN": {
-        "DirectViolation": "You are not allowed to place waypoints while planning this movement.",
-        "MinCostViolation": "The planned movement path does not meet the minimum required cost.",
-        "MaxCostViolation": "The planned movement path exceeds the maximum allowed cost.",
-        "MinDistanceViolation": "The planned movement path does not meet the minimum required distance.",
-        "MaxDistanceViolation": "The planned movement path exceeds the maximum allowed distance."
+        "DirectViolation": "Вам не дозволено розміщувати точки шляху під час планування цього переміщення.",
+        "MinCostViolation": "Запланований шлях переміщення не відповідає мінімальній необхідній вартості.",
+        "MaxCostViolation": "Запланований шлях переміщення перевищує максимально дозволену вартість.",
+        "MinDistanceViolation": "Запланований шлях переміщення не відповідає мінімальній необхідній відстані.",
+        "MaxDistanceViolation": "Запланований шлях переміщення перевищує максимально дозволену відстань."
       }
     }
   },
@@ -4781,8 +4562,8 @@
         "hint": "Оберіть актора з набору, до якого ви маєте принаймні дозвіл СПОСТЕРІГАЧА, який представляє головного персонажа для цього користувача."
       },
       "password": {
-        "hint": "Зміна пароля цього користувача призведе до виходу поточних сесій, пов'язаних із ним.",
-        "label": "Пароль гравця"
+        "label": "Пароль гравця",
+        "hint": "Зміна пароля цього користувача призведе до виходу поточних сесій, пов'язаних із ним."
       }
     },
     "SHEET": {
@@ -4791,13 +4572,12 @@
         "CHAR": "Персонаж гравця",
         "PASS": "Зміна пароля"
       },
-      "BUTTONS": {},
       "PASSWORD": {
         "Current": "Пароль (поточний)",
         "New": "Пароль (новий)",
         "Wipe": {
-          "hint": "Стерти поточний пароль замість встановлення нового.",
-          "label": "Стерти"
+          "label": "Стерти",
+          "hint": "Стерти поточний пароль замість встановлення нового."
         }
       },
       "Submit": "Зберегти налаштування гравця"
@@ -4807,15 +4587,15 @@
       "BANNED": "Користувача {user} було <strong>заблоковано</strong> у світі.",
       "UNBANNED": "Користувача {user} було <strong>розблоковано</strong> у світі."
     },
+    "ACTIONS": {
+      "releaseCharacter": "Звільнити персонажа"
+    },
     "RoleNone": "Немає",
     "RolePlayer": "Гравець",
     "RoleTrusted": "Довірений гравець",
     "RoleAssistant": "Помічник ігромайстра",
     "RoleGamemaster": "Ігромайстер",
-    "GM": "ІМ",
-    "ACTIONS": {
-      "releaseCharacter": "Звільнити персонажа"
-    }
+    "GM": "ІМ"
   },
   "USERS.AccessKey": "Пароль",
   "USERS.Role": "Роль користувача",
@@ -4823,17 +4603,17 @@
   "USERS.KeyShow": "Показати пароль",
   "USERS.Create": "Створити додаткового користувача",
   "USERS.Delete": "Видалити користувача",
-  "USERS.LoginAs": "Login as User",
-  "USERS.LoginAsGMRequired": "You must be a Gamemaster to log in as another user.",
+  "USERS.LoginAs": "Увійти як користувач",
+  "USERS.LoginAsGMRequired": "Ви маєте бути Ігромайстром, щоб увійти як інший користувач.",
   "USERS.DeleteName": "Видалити користувача: {name}",
   "USERS.Launch": "Зберегти та повернутися",
-  "USERS.FirstLaunch": "Save and Continue",
+  "USERS.FirstLaunch": "Зберегти та продовжити",
   "USERS.ManageTitle": "Керування користувачами",
   "USERS.UpdateSuccess": "Користувачів гри успішно оновлено, повернення до ігрового світу.",
   "USERS.NoGMError": "У вашому світі повинен бути принаймні один ігромайстер.",
   "USERS.DeleteWarning": "Цього користувача буде остаточно видалено з ігрового світу.",
   "USERS.DeleteGMWarning": "Ви збираєтеся видалити ігромайстра!",
-  "USERS.PasswordWarning": "Setting a password for the Gamemaster account is strongly recommended.",
+  "USERS.PasswordWarning": "Наполегливо рекомендується встановити пароль для облікового запису Ігромайстра.",
   "VISION.ModeBlindness": "Сліпота",
   "VISION.ModeBasicVision": "Базове бачення",
   "VISION.ModeDetectInvisibility": "Виявлення невидимості",
@@ -4908,8 +4688,8 @@
   "WALL.DoorSounds.Industrial": "Промислові",
   "WALL.DoorSounds.IndustrialCreaky": "Промислові, скрипучі",
   "WALL.DoorSounds.Jail": "В'язничні",
-  "WALL.DoorSounds.JailCreaky": "Jail, Creaky",
-  "WALL.DoorSounds.JailHeavy": "Jail, Heavy",
+  "WALL.DoorSounds.JailCreaky": "Тюрма, скрипучі",
+  "WALL.DoorSounds.JailHeavy": "Тюрма, важкі",
   "WALL.DoorSounds.MagicDoor": "Магічні двері",
   "WALL.DoorSounds.MagicWall": "Магічна стіна",
   "WALL.DoorSounds.Metal": "Металеві",
@@ -5077,168 +4857,81 @@
     "TYPES": {
       "base": {
         "FIELDS": {
-          "type.label": "Type",
-          "hole.label": "Is Hole",
+          "type.label": "Тип",
+          "hole.label": "Є отвором",
           "gridBased": {
             "label": "На основі сітки",
             "hint": "Фігура на основі сітки дотримується правил відстані сітки, визначених налаштуванням гри «Діагоналі сітки»."
           },
-          "x.label": "X-Origin",
-          "y.label": "Y-Origin",
-          "rotation.label": "Rotation",
-          "hole": {
-            "label": "Є отвором"
-          },
-          "rotation": {
-            "label": "Поворот"
-          },
-          "type": {
-            "label": "Тип"
-          },
-          "x": {
-            "label": "X-початок"
-          },
-          "y": {
-            "label": "Y-початок"
-          }
+          "x.label": "X-початок",
+          "y.label": "Y-початок",
+          "rotation.label": "Поворот"
         },
-        "origin.label": "Origin",
-        "origin": {
-          "label": "Початок"
-        }
+        "origin.label": "Початок"
       },
       "rectangle": {
         "name": "Прямокутник",
         "FIELDS": {
-          "width.label": "X-Size",
-          "height.label": "Y-Size",
-          "anchorX.label": "X-Anchor",
-          "anchorY.label": "Y-Anchor",
-          "anchorX": {
-            "label": "X-якор"
-          },
-          "anchorY": {
-            "label": "Y-якор"
-          },
-          "height": {
-            "label": "Y-розмір"
-          },
-          "width": {
-            "label": "X-розмір"
-          }
+          "width.label": "X-розмір",
+          "height.label": "Y-розмір",
+          "anchorX.label": "X-якор",
+          "anchorY.label": "Y-якор"
         },
-        "anchor.label": "Anchor",
-        "anchor": {
-          "label": "Якір"
-        }
+        "anchor.label": "Якір"
       },
       "circle": {
         "name": "Коло",
         "FIELDS": {
-          "radius.label": "Radius",
-          "radius": {
-            "label": "Радіус"
-          }
+          "radius.label": "Радіус"
         }
       },
       "ellipse": {
         "name": "Еліпс",
         "FIELDS": {
-          "radiusX.label": "X-Radius",
-          "radiusY.label": "Y-Radius",
-          "radiusX": {
-            "label": "X-радіус"
-          },
-          "radiusY": {
-            "label": "Y-радіус"
-          }
+          "radiusX.label": "X-радіус",
+          "radiusY.label": "Y-радіус"
         }
       },
       "cone": {
         "name": "Конус",
         "FIELDS": {
-          "radius.label": "Radius",
-          "angle.label": "Angle",
-          "curvature.label": "Curvature",
-          "angle": {
-            "label": "Кут"
-          },
-          "curvature": {
-            "label": "Вигнутість"
-          },
-          "radius": {
-            "label": "Радіус"
-          }
+          "radius.label": "Радіус",
+          "angle.label": "Кут",
+          "curvature.label": "Вигнутість"
         },
         "CURVATURES": {
-          "round.label": "Round",
-          "flat.label": "Flat",
-          "semicircle.label": "Semicircle",
-          "flat": {
-            "label": "Плаский"
-          },
-          "round": {
-            "label": "Круглий"
-          },
-          "semicircle": {
-            "label": "Півколо"
-          }
+          "round.label": "Круглий",
+          "flat.label": "Плаский",
+          "semicircle.label": "Півколо"
         }
       },
       "ring": {
         "name": "Кільце",
         "FIELDS": {
-          "radius.label": "Radius",
-          "innerWidth.label": "Inner Width",
-          "outerWidth.label": "Outer Width",
-          "innerWidth": {
-            "label": "Внутрішня ширина"
-          },
-          "outerWidth": {
-            "label": "Зовнішня ширина"
-          },
-          "radius": {
-            "label": "Радіус"
-          }
+          "radius.label": "Радіус",
+          "innerWidth.label": "Внутрішня ширина",
+          "outerWidth.label": "Зовнішня ширина"
         }
       },
       "line": {
         "name": "Лінія",
         "FIELDS": {
-          "width.label": "Width",
-          "length.label": "Length",
-          "length": {
-            "label": "Довжина"
-          },
-          "width": {
-            "label": "Ширина"
-          }
+          "width.label": "Ширина",
+          "length.label": "Довжина"
         }
       },
       "emanation": {
         "name": "Випромінювання",
         "FIELDS": {
-          "base.label": "Base",
-          "radius.label": "Radius",
-          "base": {
-            "label": "Основа"
-          },
-          "radius": {
-            "label": "Радіус"
-          }
+          "base.label": "Основа",
+          "radius.label": "Радіус"
         }
       },
       "polygon": {
         "name": "Багатокутник",
         "FIELDS": {
-          "points.label": "Points",
-          "origin.label": "Origin",
-          "origin": {
-            "label": "Початок"
-          },
-          "points": {
-            "label": "Точки"
-          }
+          "points.label": "Точки",
+          "origin.label": "Початок"
         }
       },
       "token": {
@@ -5246,39 +4939,18 @@
         "FIELDS": {
           "x.label": "X",
           "y.label": "Y",
-          "width.label": "Width",
-          "height.label": "Height",
-          "shape.label": "Shape",
-          "height": {
-            "label": "Висота"
-          },
-          "shape": {
-            "label": "Фігура"
-          },
-          "width": {
-            "label": "Ширина"
-          }
+          "width.label": "Ширина",
+          "height.label": "Висота",
+          "shape.label": "Фігура"
         },
-        "position.label": "Position",
-        "size.label": "Size",
-        "position": {
-          "label": "Позиція"
-        },
-        "size": {
-          "label": "Розмір"
-        }
+        "position.label": "Позиція",
+        "size.label": "Розмір"
       },
       "grid": {
         "name": "Клітинки сітки",
         "FIELDS": {
-          "offsets.label": "Grid Offsets",
-          "origin.label": "Origin",
-          "offsets": {
-            "label": "Зміщення сітки"
-          },
-          "origin": {
-            "label": "Початок"
-          }
+          "offsets.label": "Зміщення сітки",
+          "origin.label": "Початок"
         }
       }
     },
@@ -5297,320 +4969,6 @@
       "ControlWalls": "Контролюйте групу стін, які визначають межу бажаної фігури.",
       "EmptyEnclosedArea": "Область, обмежена контрольованими стінами, порожня! Переконайтеся, що зовнішні стіни утворюють замкнутий контур і з'єднані кінець до кінця.",
       "NoControlledWalls": "Ви не контролюєте жодної стіни!"
-    }
-  },
-  "SIDEBAR": {
-    "DeleteManyWarning": "{count} {type} буде остаточно видалено без можливості відновлення.",
-    "PLACEABLES": {
-      "Categories": {
-        "Gamemaster": "У власності Ігромайстра",
-        "Player": "У власності гравця",
-        "NoAuthor": "Без автора",
-        "NoLevel": "Без рівня"
-      },
-      "Filter": {
-        "Any": "Будь-який",
-        "No": "Ні",
-        "Viewed": "Лише переглянуті",
-        "Yes": "Так",
-        "ACTIONS": {
-          "Clear": "Очистити"
-        },
-        "Bottom": "Низ",
-        "Level": "Фільтр за рівнем",
-        "Title": "Розширений фільтр",
-        "Tooltip": "Розширені фільтри. Клацніть правою кнопкою, щоб очистити.",
-        "Top": "Верх"
-      },
-      "Meta": {
-        "attachedToHiddenToken": "Прикріплено до прихованого токена",
-        "attachedToToken": "Прикріплено до токена",
-        "empty": "Порожньо",
-        "hidden": "Приховано від гравців",
-        "locked": "Заблоковано",
-        "visible": "Видимий для деяких гравців"
-      },
-      "WALLS": {
-        "blank": "Порожні стіни",
-        "door": "Двері",
-        "ethereal": "Ефемерні стіни",
-        "filterByCategory": "Фільтр за категорією",
-        "invisible": "Невидимі стіни",
-        "normal": "Звичайні стіни",
-        "secret": "Приховані двері",
-        "terrain": "Стіни рельєфу",
-        "window": "Вікна"
-      },
-      "ACTIONS": {
-        "ChangeLevel": "Змінити рівень",
-        "Clear": "Очистити",
-        "Hidden": "Прихований",
-        "Hide": "Приховати",
-        "InLevel": "Входить до рівня",
-        "Lock": "Заблокувати",
-        "Locked": "Заблокований",
-        "NotInLevel": "Не входить до рівня",
-        "Show": "Показати",
-        "Unlock": "Розблокувати",
-        "Unlocked": "Розблокований",
-        "Visible": "Видимий"
-      },
-      "Search": {
-        "placeholder": "Фільтр {name}"
-      }
-    },
-    "ACTIONS": {
-      "CREATE": {
-        "ActiveEffect": "Створити активний ефект"
-      }
-    },
-    "TabPlaceables": "Розміщувані об'єкти",
-    "COMPENDIUM": {
-      "LABELS": {
-        "Ownership": "Приховано від гравців"
-      }
-    }
-  },
-  "TOKEN": {
-    "FIELDS": {
-      "hidden": {
-        "hint": "Приховати цей токен від гравців.",
-        "label": "Прихований"
-      },
-      "locked": {
-        "hint": "Заборонити переміщення цього токена на полотні.",
-        "label": "Заблокований"
-      },
-      "movementAction": {
-        "hint": "Коли вибрано «За замовчуванням», дія переміщення для цього токена визначається автоматично."
-      },
-      "depth": {
-        "label": "Z-розмір"
-      },
-      "height": {
-        "label": "Y-розмір"
-      },
-      "level": {
-        "label": "Рівень"
-      },
-      "width": {
-        "label": "X-розмір"
-      }
-    },
-    "ImageCycleNext": "Наступне зображення токена",
-    "ImageCyclePrev": "Попереднє зображення токена",
-    "ImagePathOverridden": "Це зображення заміщено текстурою суб'єкта динамічного кільця токена.",
-    "ImagePreview": "Попередній перегляд зображення токена",
-    "Anchor": "Якір",
-    "DeleteAttachedRegionWarning": "Ви видаляєте токен, до якого прикріплено регіон. Прикріплені до нього регіони буде остаточно видалено.",
-    "DetectionOverride": "Перевизначити режим виявлення",
-    "MOVEMENT": {
-      "NOTIFICATIONS": {
-        "PLAN": {
-          "DirectViolation": "Вам не дозволено розміщувати точки шляху під час планування цього переміщення.",
-          "MaxCostViolation": "Запланований шлях переміщення перевищує максимально дозволену вартість.",
-          "MaxDistanceViolation": "Запланований шлях переміщення перевищує максимально дозволену відстань.",
-          "MinCostViolation": "Запланований шлях переміщення не відповідає мінімальній необхідній вартості.",
-          "MinDistanceViolation": "Запланований шлях переміщення не відповідає мінімальній необхідній відстані."
-        }
-      }
-    },
-    "NOTIFICATIONS": {
-      "PlacedTokenRotationNotAllowed": "Вам не дозволено повертати розміщений токен."
-    },
-    "PROTOTYPE": {
-      "OverridesWarning": "Це поле визначено перевизначеннями прототипу токена і не може бути відредаговано безпосередньо."
-    },
-    "Size": "Розмір"
-  },
-  "GAME": {
-    "WorldShuttingDown": "Ігровий світ вимикається, і ви повернетеся на головну сторінку сервера."
-  },
-  "INVITATIONS": {
-    "InternetV6": "Інтернет (IPv6)",
-    "Recheck": "Перевірити з'єднання знову",
-    "Internet": "Інтернет (IPv4)"
-  },
-  "PLAYLIST": {
-    "Preload": "Передзавантажити звуки",
-    "SoundAdd": "Додати звук"
-  },
-  "PLAYLIST_SOUND": {
-    "Create": "Створити звук"
-  },
-  "SCENE": {
-    "PullEveryone": "Перетягнути всіх",
-    "Audio": "Аудіо",
-    "CurrentLevel": "Поточний рівень",
-    "Darkness": "Темрява",
-    "Details": "Подробиці",
-    "DeterminingDimensions": "Визначення розмірів сцени.",
-    "Environment": {
-      "Base": "Базове середовище",
-      "Dark": "Середовище темряви",
-      "DarkHint": "Діє як базові налаштування середовища, але застосовується, коли рівень темряви сцени наближається до 1.",
-      "Reset": "Скинути до типових параметрів"
-    },
-    "FIELDS": {
-      "fog": {
-        "MODES": {
-          "DISABLED": "Немає",
-          "INDIVIDUAL": "Індивідуальний",
-          "SHARED": "Спільний"
-        },
-        "mode": {
-          "hint": "Керує режимом туману війни: «Немає» вимикає дослідження (токени бачать лише те, що бачать зараз), «Індивідуальний» відстежує дослідження окремо для кожного користувача, а «Спільний» використовує єдиний стан дослідження, до якого долучаються всі користувачі.",
-          "label": "Режим дослідження"
-        }
-      },
-      "grid": {
-        "distance": {
-          "hint": "Відстань, яку представляє кожна клітинка сітки на цій сцені, в одиницях, що відповідають ігровій системі."
-        }
-      },
-      "initialLevel": {
-        "hint": "Якщо користувач має видимість цього рівня, він буде розміщений на ньому під час першого активування сцени або якщо сцена активна під час приєднання до гри.",
-        "label": "Початковий рівень"
-      },
-      "shiftX": {
-        "hint": "Зміщення, застосоване до ігрової області сцени, яка за замовчуванням відцентрована на полотні.",
-        "label": "X-зміщення"
-      },
-      "shiftY": {
-        "label": "Y-зміщення"
-      },
-      "transition": {
-        "activeOnly": {
-          "hint": "Відтворювати цю анімацію переходу лише тоді, коли сцену активовано або коли вона активна після приєднання до гри.",
-          "label": "Лише коли активна"
-        },
-        "duration": {
-          "hint": "Тривалість анімації переходу в мілісекундах.",
-          "label": "Тривалість"
-        },
-        "type": {
-          "hint": "Тип анімації переходу, яка відтворюється під час перегляду сцени.",
-          "label": "Тип переходу"
-        }
-      }
-    },
-    "FogModeChangeMessage": "Режим туману війни змінено. Це перезавантажить дослідження туману та скине зір.",
-    "FogOfWar": "Туман війни",
-    "GlobalIllumination": "Глобальне освітлення",
-    "GridAppearance": "Вигляд",
-    "GridAppearanceHint": "Налаштуйте вигляд ліній сітки.",
-    "GridMeasurement": "Вимірювання",
-    "GridMechanics": "Механіка",
-    "InheritedField": "Значення цього поля успадковується від рівня «{level}». Натисніть тут, щоб редагувати його безпосередньо.",
-    "InitialLevel": "Початковий рівень",
-    "Perception": "Сприйняття",
-    "Presentation": "Оформлення",
-    "Properties": "Властивості сцени",
-    "TABS": {
-      "SHEET": {
-        "environment": "Середовище",
-        "levels": "Рівні",
-        "misc": "Різне",
-        "visibility": "Видимість"
-      }
-    },
-    "Transition": {
-      "Animation": "Анімація переходу",
-      "Config": "Налаштувати",
-      "Preview": "Попередній перегляд",
-      "Types": {
-        "crosshatch": "Перехресна штриховка",
-        "dots": "Крапки",
-        "fade": "Згасання",
-        "glitch": "Збій",
-        "hole": "Отвір",
-        "holeSwirl": "Вихор отвору",
-        "hologram": "Голограма",
-        "morph": "Морфінг",
-        "swirl": "Вихор",
-        "waterDrop": "Крапля води",
-        "waves": "Хвилі",
-        "whiteNoise": "Білий шум",
-        "wind": "Вітер"
-      }
-    },
-    "BackgroundScaleHint": "Використовуйте SHIFT + Прокрутка або SHIFT + Стрілка вгору та SHIFT + Стрілка вниз для налаштування розміру фонового зображення сцени.",
-    "GridResizeHint": "Використовуйте ALT + Прокрутка або ALT + Стрілка вгору та ALT + Стрілка вниз для налаштування розміру сітки."
-  },
-  "SETTINGS": {
-    "UI": {
-      "FIELDS": {
-        "chatBackground": {
-          "hint": "Показувати журнал чату з фоном, а не накладати картки чату поверх полотна.",
-          "label": "Фон чату"
-        }
-      },
-      "ACTIONS": {
-        "Reset": "Скинути"
-      }
-    }
-  },
-  "TILE": {
-    "FIELDS": {
-      "hidden": {
-        "hint": "Приховати цей тайл від гравців.",
-        "label": "Прихований"
-      },
-      "OCCLUSION_MODES": {
-        "FADE": {
-          "label": "Згасання"
-        },
-        "NONE": {
-          "label": "Немає"
-        },
-        "RADIAL": {
-          "label": "Радіальний"
-        },
-        "SURFACE": {
-          "label": "Поверхня"
-        }
-      },
-      "name": {
-        "hint": "Необов'язкова назва, яка допомагає ідентифікувати тайл.",
-        "label": "Назва"
-      },
-      "occlusion": {
-        "modes": {
-          "label": "Режими затулення"
-        }
-      },
-      "restrictions": {
-        "label": "Обмеження"
-      },
-      "texture": {
-        "alphaThreshold": {
-          "hint": "Пікселі зображення тайла зі значеннями альфа нижче цього порога не обмежують світло чи погоду та не викликають тьмяніння при наведенні.",
-          "label": "Поріг альфа-каналу"
-        }
-      }
-    },
-    "Anchor": "Якір тайла",
-    "OcclusionModeSurface": "Поверхня",
-    "TABS": {
-      "video": "Відео"
-    }
-  },
-  "PERMISSION": {
-    "RegionCreate": "Створювати регіони",
-    "RegionCreateHint": "Дозволити користувачам із цією роллю створювати регіони.",
-    "Setting": "Дозволи",
-    "MacroScriptHint": "Дозволити користувачам з цією роллю створювати, оновлювати та видаляти JavaScript макроси з доступом до API Foundry VTT, а також виконувати скрипти в поведінках регіонів."
-  },
-  "USERS": {
-    "FirstLaunch": "Зберегти та продовжити",
-    "LoginAs": "Увійти як користувач",
-    "LoginAsGMRequired": "Ви маєте бути Ігромайстром, щоб увійти як інший користувач.",
-    "PasswordWarning": "Наполегливо рекомендується встановити пароль для облікового запису Ігромайстра."
-  },
-  "WALL": {
-    "DoorSounds": {
-      "JailCreaky": "Тюрма, скрипучі",
-      "JailHeavy": "Тюрма, важкі"
     }
   }
 }

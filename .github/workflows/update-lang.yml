@@ -1,0 +1,60 @@
+name: Update lang baseline
+
+on:
+  workflow_dispatch:
+    inputs:
+      build:
+        description: "Foundry VTT build to sync lang/en.json from (e.g. 14.371). Empty = current module.json version."
+        required: false
+        type: string
+      en_json_url:
+        description: "Optional direct URL to core en.json (overrides the foundry.zip download)."
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-lang
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Resolve build
+        run: |
+          BUILD="${{ inputs.build }}"
+          [ -z "$BUILD" ] && BUILD=$(jq -r '.compatibility.verified' module.json)
+          echo "BUILD=$BUILD" >> "$GITHUB_ENV"
+
+      - name: Download core en.json
+        run: |
+          if [ -n "${{ inputs.en_json_url }}" ]; then
+            curl -fsSL "${{ inputs.en_json_url }}" -o /tmp/en-new.json
+          else
+            curl -fsSL "https://foundryvtt.com/releases/download/$BUILD/foundry.zip" -o /tmp/foundry.zip
+            unzip -p /tmp/foundry.zip resources/app/public/lang/en.json > /tmp/en-new.json
+          fi
+          python3 -c "import json; print('en.json top-level keys:', len(json.load(open('/tmp/en-new.json', encoding='utf-8'))))"
+
+      - name: Install baseline, prune uk.json, refresh worklist
+        run: |
+          cp lang/en.json /tmp/en-old.json
+          cp /tmp/en-new.json lang/en.json
+          python3 update_baseline.py --old-en /tmp/en-old.json --build "$BUILD"
+
+      - name: Commit and push
+        run: |
+          git config --global user.email "actions@github.com"
+          git config --global user.name "GitHub Actions"
+          git add lang/en.json lang/uk.json helpers/worklist.json module.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: update en.json baseline to $BUILD"
+            git push
+          fi
